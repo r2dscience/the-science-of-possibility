@@ -1,0 +1,94 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "The Science of Possibility"
+  subtitle: "A Boundary-First Reconstruction of Science"
+  author: "Josh E. Baker"
+  chapters:
+    - index.md
+    - preface.md
+    - note-on-method.md
+    - part: "Part I — The Scientific Origins of R²D"
+      chapters:
+        - part-01/01-molecular-mechanisms.md
+        - part-01/02-boltzmann.md
+        - part-01/03-observational-inversion.md
+        - part-01/04-possibility-before-probability.md
+    - part: "Part II — The Mathematical Foundations"
+      chapters:
+        - part-02/05-boundary-defines-count.md
+        - part-02/06-landscape-of-possibility.md
+        - part-02/07-constraint-and-direction.md
+        - part-02/08-thermodynamic-turbine.md
+        - part-02/09-recursive-replacement.md
+        - part-02/10-r2d-law.md
+        - part-02/11-second-law.md
+    - part: "Part III — From Counting to Physics"
+      chapters:
+        - part-03/12-organizing-background.md
+        - part-03/13-space-and-time.md
+        - part-03/14-motion-and-velocity.md
+        - part-03/15-energy-force-and-mass.md
+        - part-03/16-symmetric-recurrence.md
+        - part-03/17-two-horizons.md
+        - part-03/18-physical-projection.md
+    - part: "Part IV — Thermodynamics and the Life Sciences"
+      chapters:
+        - part-04/19-statistical-mechanics.md
+        - part-04/20-chemical-thermodynamics.md
+        - part-04/21-muscle-contraction.md
+        - part-04/22-protein-folding.md
+        - part-04/23-biological-function.md
+        - part-04/24-life-and-evolution.md
+    - part: "Part V — Classical Mechanics"
+      chapters:
+        - part-05/25-mechanical-motion.md
+        - part-05/26-oscillation-and-harmonic-structure.md
+        - part-05/27-hamiltonian-mechanics.md
+        - part-05/28-fluid-mechanics.md
+        - part-05/29-limits-of-continuum-mechanics.md
+    - part: "Part VI — Quantum Mechanics"
+      chapters:
+        - part-06/30-quantum-horizon.md
+        - part-06/31-blackbody-radiation.md
+        - part-06/32-quantum-states-and-measurement.md
+        - part-06/33-interference-and-entanglement.md
+        - part-06/34-spin-and-quantum-statistics.md
+        - part-06/35-electromagnetism.md
+        - part-06/36-quantum-bound-states.md
+    - part: "Part VII — Gravitation and Cosmology"
+      chapters:
+        - part-07/37-gravitational-horizon.md
+        - part-07/38-mass-and-relativity.md
+        - part-07/39-gravity-and-geometry.md
+        - part-07/40-orbital-mechanics.md
+        - part-07/41-black-holes.md
+        - part-07/42-cosmology.md
+        - part-07/43-quantum-gravitational-relation.md
+    - part: "Part VIII — Computation and Scientific Discovery"
+      chapters:
+        - part-08/44-mathematics-of-compatibility.md
+        - part-08/45-computation-and-decision.md
+        - part-08/46-consciousness.md
+        - part-08/47-artificial-intelligence-and-science.md
+        - part-08/48-r2d-research-program.md
+  appendices:
+    - terminology.md
+    - equation-register.md
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    number-sections: true
+    html-math-method: mathjax
+  pdf:
+    documentclass: scrreprt
+    pdf-engine: lualatex
+    toc: true
+    number-sections: true
+
+execute:
+  enabled: false
