@@ -1,96 +1,81 @@
 # The Observational Inversion
 
-**The inversion is a testable logical error.** A subordinate observation may correctly identify a mechanism yet fail to identify its organizing cause. The strongest test is to retain the local count structure and alter only the enclosing compatibility: if the directional support reverses, the fixed subordinate structure is not sufficient to determine that direction. This is a mathematical insufficiency result, not a denial that local interventions can have physical consequences.
+Suppose we block one myosin transition and the muscle stops shortening. We remove the block and shortening resumes. With suitable controls we have a good argument that the transition is necessary under the conditions of our experiment. Have we learned what determined whether the muscle shortened, held its length or was stretched?
 
-## Two descriptions of a change
+To investigate a muscle I start with something I can measure. I change the load and record the movement. I change the solution and record the spectrum. From these observations I try to reconstruct the relationship among the load, the chemistry and the molecular populations. In this order of discovery, the observations come first.
 
-Suppose a protein changes conformation as a muscle shortens. It is natural to describe the protein transition as producing shortening. That description can be experimentally useful: interrupting the transition may interrupt shortening. But it omits a second relationship, namely the chemical and mechanical organization under which the transition participates in shortening rather than another mechanical outcome.
+In the order of explanation proposed by R²D, the relationship comes first. The muscle, the load and the chemical conditions define a common mechanical and chemical comparison in which a molecular transition can participate. What the transition accomplishes depends on that comparison.
 
-The observational inversion is the attribution of the organizing relation to the subordinate process through which it becomes observable. R²D asks us to separate these roles. A subordinate occurrence realizes a possibility; the enclosing compatibility defines the possibilities and their relations. The term inversion refers to the reversal of that explanatory priority, not to a claim that every microscopic model is mathematically incorrect.
+I call it the *observational inversion* when we mistake the order in which we discover a relationship for the order in which it organizes what we observe. It is easy to make precisely when an experiment succeeds. Having found a change through which the work of the muscle becomes visible, we give that change responsibility for determining what work the whole muscle can do.
 
-## An exact reversal of directional support
+There are two questions here, and we can settle one of them with four sites. Can a complete inventory of the local alternatives determine which of two classes has more ways of being realized in the whole? What, in the R²D account, determines that difference?
 
-The distinction can be made precise with a finite construction. Return to the four binary positions of Chapter 2, and compare the local classes $a$ and $b$ with one and two heads, respectively. Their native multiplicities are
+For the first question I will give you considerably more than any spectrometer has ever given me. You will know every local arrangement, the identity of every occupied site, and exactly how many arrangements belong to each class.
+
+<!--page-->
+
+## Four against six
+
+Keep just the arrangements with one attachment, class $a$, and two attachments, class $b$. Their local counts are $W(a)=4$ and $W(b)=6$. Give each arrangement a place beside it for a mark. A complete realization consists of the arrangement together with one permitted mark.
+
+In the first enclosure every arrangement takes a single mark. In the second each one-attachment arrangement admits three different marks and each two-attachment arrangement admits two. In the third the corresponding choices are four and one. You could construct all three comparisons with the same ten cards by changing the holes through which each card can be fastened to a board.
+
+![Each column stands for one local arrangement. Each dot is one admitted combination of that arrangement and a mark. Reading the columns alone gives four and six in every enclosure. Counting the dots gives three different comparisons.](figures/completions.png)
+
+In each of these examples every member of class $i$ admits the same number of marks, $e(i)$. The complete count $\Theta(i)$ in the specified enclosure is
 
 $$
-W(a)=4,\qquad W(b)=6.
-$$
-
-Now introduce an enclosing boundary that admits joint realizations of the local system and a complementary domain. For this illustration suppose each realization within a local class has the same number of admissible enclosing extensions, denoted $e(a)$ and $e(b)$. The enclosing counts associated with the local alternatives are then
-
-$$
-J(a)=W(a)e(a),\qquad J(b)=W(b)e(b).
+\Theta(a)=W(a)e(a),\qquad \Theta(b)=W(b)e(b).
 $$ {#eq-extension}
 
-The product is valid here because extension cardinality is constant within each specified class. In general, the enclosing count is a sum of extension cardinalities over the local realizations, and the extensions need not be independent.
+If two arrangements in one class admit different numbers of marks, add the individual counts instead. The mark sets can overlap, since the arrangement remains part of each complete pair.
 
-Consider three enclosing relations:
+We have kept every local arrangement available. The difference $\Theta(b)-\Theta(a)$ has gone from $+2$ through zero to $-10$. I will call its sign the direction of *support* in this comparison. No card has moved.
 
-| Enclosing relation | $e(a)$ | $e(b)$ | $J(a)$ | $J(b)$ | $J(b)-J(a)$ |
-|---|---:|---:|---:|---:|---:|
-| I | 1 | 1 | 4 | 6 | 2 |
-| II | 3 | 2 | 12 | 12 | 0 |
-| III | 4 | 1 | 16 | 6 | −10 |
+<!--page-->
 
-The native local landscape has not changed. The enclosing count difference has changed sign. There is no need to alter a local transition rate, assign a force, or introduce a probability to demonstrate the reversal.
+## How much more would we need to know?
 
-These integers can be constructed explicitly by giving each local realization a compatible set of labeled complementary alternatives of the specified size. They are an illustrative finite model, not measured biological parameters.
+Suppose I give you one additional measurement. There are 22 complete realizations. Does that settle the direction?
 
-The conclusion is precise: the sign of the native local multiplicity difference does not determine the sign of the complete compatible-count difference. The latter is owned by the enclosing relation.
+The third enclosure has 22. It admits sixteen realizations with one attachment and six with two. Give each arrangement in $a$ just one mark and each in $b$ three. The answer is again 22, now divided into four and eighteen. Even the size of the whole, added to a complete inventory of the local alternatives, leaves the direction undecided.
 
-> **Figure placeholder 3.1.** Three panels showing unchanged local multiplicities of four and six, with different enclosing extensions producing positive, zero, and negative count differences.
+For positive extension counts the condition for $b$ to have greater support is simply $e(b)/e(a)>2/3$. Equality gives a tie. It suffices to measure whether this ratio lies below, at or above the threshold. For example, even without knowing the total, learning that every member of $b$ has at least as many extensions as every member of $a$ would decide the comparison in favor of $b$.
 
-## The statistical-mechanical counterpart
+The reasoning has a general form. A record is sufficient for a specified answer exactly when every case that gives the same record gives the same answer. Necessity follows because a rule applied to a single input must give a single result. For sufficiency, take any attainable record and assign it the answer given by any case that produces it. Agreement makes the choice immaterial.
 
-The reversal is decisive against local sufficiency: both preparations retain the same local count landscape but disagree on directional support. A theory can describe this with conventional statistical mechanics while still making a different claim about what organizes it.
+This is a test for recovery. Our two enclosures with 22 realizations fail it. A finer measurement of the *same four sites* cannot help. We have specified all four sites down to the last attachment.
 
-Consider a small system exchanging energy with a large reservoir, with a fixed combined energy $E$. In a conventional microcanonical construction, a system class of energy $E_i$ and degeneracy $g_i$ has combined multiplicity
+The R²D causal proposal goes further. It gives organizing priority to the compatibility that determines which complete realizations the sites can enter. The finite calculation establishes exactly where the local explanation runs out. The proposal tells us where to look next. In muscle that distinction directs attention to the relationship between a switch and the mechanical receiver it shares with the other switches.
+
+<!--page-->
+
+## What the reservoir contributes
+
+A familiar calculation in statistical mechanics gives the marks a physical meaning. A small system exchanges energy with a reservoir. Assume that energies add, that the interaction energy is negligible at the resolution used, and that the combined energy has a fixed value $E$.
+
+There are $g_i$ distinguishable states of the small system at energy $E_i$. Each can be paired with every reservoir state at the remaining energy, $E-E_i$. If $W_R$ counts those states, the exact count under these assumptions is
 
 $$
 W_{\mathrm{total}}(i)=g_i W_R(E-E_i).
 $$ {#eq-reservoir}
 
-For a sufficiently large reservoir, expansion of its entropy gives
+The second factor can vary by many orders of magnitude even when two neighboring levels have the same $g_i$. Under equal weighting of the combined states, the probability of a level is its combined count divided by the sum of those counts.
 
-$$
-\ln W_R(E-E_i)\simeq \ln W_R(E)-\frac{E_i}{k_BT}.
-$$
-
-Under the equal-weight assumption for the accessible combined microstates, normalization yields
+For a large reservoir with nearly constant temperature over the energies exchanged, the slope of $\ln W_R$ with respect to reservoir energy is approximately $1/(k_BT)$. To first order, $\ln W_R(E-E_i)$ differs from a common constant by $-E_i/(k_BT)$. The constant cancels on normalization. In this canonical approximation,
 
 $$
 p_i=\frac{g_i e^{-E_i/(k_BT)}}{\sum_j g_j e^{-E_j/(k_BT)}}.
 $$ {#eq-canonical}
 
-This derivation is conventional science. It illustrates the same ordering as the finite example: the weight of a local class is conditioned by the number of compatible realizations of the encompassing system. The canonical probability distribution is not a property of the isolated local class alone.
+We have written the answer entirely in terms of the small system and a temperature. The reservoir that supplied the compatible count has all but disappeared from the notation.
 
-The R²D interpretation places the enclosing compatibility in the organizing position. The reservoir example does not prove the entire R²D ontology; it shows that the proposed count architecture is already instantiated in familiar statistical mathematics. Experiments that change reservoir conditions while monitoring local occupancies provide a physical counterpart to this relation.
+R²D calls the reassignment of organizing agency to a readable consequence *epiphenomenological projection*, abbreviated EP. We can use the compact expression above with complete confidence within its domain. The projection error would enter if, because the reservoir states had disappeared from the expression, we credited the isolated levels with determining their own thermal populations.
 
-## What the mathematical result says about causation
+One more choice entered this calculation almost unnoticed. We gave every combined state equal weight. What exactly did we count once?
 
-The formal counterexample establishes that the fixed local description is insufficient; R²D’s further organizing-causality premise assigns priority to the complete enclosure. These claims must not be conflated.
+<!--sources-->
 
-The example establishes an asymmetry of dependence. A local realization cannot by itself define the complete joint classification, and a local multiplicity difference is insufficient to determine the encompassing count difference. Changing the enclosing extension can change that difference even while the local multiplicity remains fixed.
+## Sources and further reading {.unnumbered}
 
-R²D interprets this asymmetry as organizing causal priority. The mathematical result does not, without a realization postulate and physical mapping, establish how fast an observed transition occurs, whether it occurs in a finite experimental interval, or how a laboratory intervention is transmitted. Those questions remain the province of kinetics, mechanics, and the specified physical mapping.
-
-Nor is the enclosing boundary a new microscopic agent. It is not an invisible object that pushes subordinate objects. It is the relation in which their identities and compatibility are defined. The use of the word *cause* here concerns the organization of admissible realization rather than an extra force term in a motion equation.
-
-## Why resolution matters
-
-Higher experimental resolution often reveals more subordinate distinctions. It may resolve multiple structural intermediates that were formerly grouped together. It does not follow that the most finely resolved distinctions own every state classification at larger scales.
-
-For example, if an enzyme assay measures turnover, it may be immaterial which individual enzyme realizes each counted event. If a single-molecule experiment instead tracks a labeled enzyme, identity becomes readable in that particular experiment. Neither measurement abolishes the other boundary. The two observations refer to different count relations.
-
-R²D will later use this principle to examine circumstances in which only part of the enclosing relation remains readable. Conventional equations may remain successful descriptions even where the relations that organize their variables cannot be jointly observed. This is the motivation for the later theory of physical projection, not yet a derivation of any quantum or gravitational law.
-
-## An experimental question
-
-An instructive experiment compares a local switch landscape under two enclosing conditions while measuring both local occupancy and an enclosing output. The experimental challenge is to establish which local distinctions are preserved, which compatibility conditions change, and which measured quantities track that change. A kinetic model and an R²D representation can then be compared against the same measurements. Merely renaming a fitted rate as a constraint would not constitute an independent test.
-
-The remaining question is how a relation among possible realizations becomes a description of the occurrences we measure. That requires distinguishing possibility from probability.
-
-## Further reading
-
-- [R²D Addendum 105: The Observational Inversion](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-105-the-observational-inversion.html).
-- [R²D Canon, Part I, §§2.6, 4.7 and 7.1–7.6](https://r2dscience.github.io/r2d-canon-publication/canon/part-i.html).
+[R²D Addendum 105](https://github.com/r2dscience/r2d-canon-publication/blob/a42bdef8d2788c4e0bb7e25486be841d745fc530/addenda/addendum-105-the-observational-inversion.md) develops the observational inversion. [Canon, Part I, §5](https://github.com/r2dscience/r2d-canon-publication/blob/a42bdef8d2788c4e0bb7e25486be841d745fc530/canon/part-i.md) distinguishes a limit on what a boundary can resolve from EP projection. [Addendum 188](https://github.com/r2dscience/r2d-canon-publication/blob/a42bdef8d2788c4e0bb7e25486be841d745fc530/addenda/addendum-188-what-counting-cannot-identify.md) treats identification by counting, and [Addendum 234](https://github.com/r2dscience/r2d-canon-publication/blob/a42bdef8d2788c4e0bb7e25486be841d745fc530/addenda/addendum-234-physical-realization-is-constrained-by-mathematical-compatibility.md), §234.1, gives the response criterion. For the thermal comparison, the derivative used here follows from the microcanonical definition of temperature, $1/T=(\partial S_{\mathrm{phys}}/\partial E)_{V,N}$.

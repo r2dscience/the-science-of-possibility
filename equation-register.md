@@ -20,75 +20,81 @@ This is the second-draft manuscript equation index, generated from the actual ch
 
 ## Numbered equation inventory
 
-## Part 1 — The Scientific Origins of R²D
+## Part 1 — The Experimental Origin of R²D
 
-### Chapter 1 — The Problem with Molecular Mechanisms
+### Chapter 1 — What Determines the Force of a Muscle?
 
-**@eq-atp** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-atp`.
+**@eq-phosphate-balance** — Difference of the phosphate-release balances at fixed temperature and fixed activities of the other participants.
 
 $$
-\Delta_r G=\Delta_r G^\circ+RT\ln\frac{a_{\mathrm{ADP}}a_{\mathrm{P_i}}}{a_{\mathrm{ATP}}}.
+\mu_{\mathrm{mech},2}-\mu_{\mathrm{mech},1}=-RT\ln\frac{a_2}{a_1}.
 $$
 
-**@eq-force-scale** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-force-scale`.
+**@eq-atp** — Biochemical free energy of ATP hydrolysis at the specified standard state and water activity.
+
+$$
+\Delta_r G=\Delta_r G^{\circ\prime}+RT\ln\frac{a_{\mathrm{ADP}}a_{\mathrm{P_i}}}{a_{\mathrm{ATP}}}.
+$$
+
+**@eq-force-scale** — Reversible mean force for a specified, fully coupled step with positive displacement.
 
 $$
 F_{\mathrm{rev}}=\frac{g}{d}.
 $$
 
-**@eq-pv** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-pv`.
+**@eq-pv** — Work done by a gas along a quasistatic closed path.
 
 $$
 W_{\mathrm{cycle}}=\oint p\,dV.
 $$
 
-### Chapter 2 — Boltzmann's Unfinished Science
+### Chapter 2 — What Did Boltzmann Count?
 
-**@eq-boltzmann** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-boltzmann`.
-
-$$
-S_{\mathrm{phys}}=k_B\ln W.
-$$
-
-**@eq-binomial** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-binomial`.
+**@eq-binomial** — All binary assignments at distinguishable sites are admitted.
 
 $$
 W(m)=\binom{N}{m}.
 $$
 
-**@eq-classification** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-classification`.
+**@eq-classification** — The boundary specifies the finite native domain and its classification.
 
 $$
-\pi_B:\Omega_B\longrightarrow\mathcal M_B.
+\pi_B:\mathfrak M_B\longrightarrow\mathcal M_B.
 $$
 
-**@eq-fiber** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-fiber`.
+**@eq-fiber** — Cardinality of the class defined by the specified reading.
 
 $$
 W_B(i)=|\pi_B^{-1}(i)|.
 $$
 
-**@eq-product** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-product`.
+**@eq-product** — Every pair is admitted and distinguished. Additivity of logarithms requires positive counts.
 
 $$
 W_{AB}=W_AW_B,\qquad \ln W_{AB}=\ln W_A+\ln W_B.
 $$
 
+**@eq-boltzmann** — Physical microcanonical entropy in the conventional normalization for a nonempty class.
+
+$$
+S_{\mathrm{phys}}=k_B\ln W.
+$$
+
 ### Chapter 3 — The Observational Inversion
 
-**@eq-extension** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-extension`.
+**@eq-extension** — Complete counts when each member of a given local class admits the same number of extensions.
 
 $$
-J(a)=W(a)e(a),\qquad J(b)=W(b)e(b).
+\Theta(a)=W(a)e(a),\qquad \Theta(b)=W(b)e(b).
 $$
 
-**@eq-reservoir** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-reservoir`.
+**@eq-reservoir** — Exact with additive energy and all compatible pairs admitted and distinguished.
 
 $$
 W_{\mathrm{total}}(i)=g_i W_R(E-E_i).
 $$
 
-**@eq-canonical** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-canonical`.
+**@eq-canonical** — Canonical weights from equal joint weighting and the first-order large-reservoir approximation.
 
 $$
 p_i=\frac{g_i e^{-E_i/(k_BT)}}{\sum_j g_j e^{-E_j/(k_BT)}}.
@@ -96,23 +102,24 @@ $$
 
 ### Chapter 4 — Possibility Before Probability
 
-**@eq-normalization** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-normalization`.
+**@eq-normalization** — Equal weight per member of a finite nonempty domain partitioned into classes.
 
 $$
-q(i)=\frac{W(i)}{\sum_jW(j)}.
+q(i)=\frac{W(i)}{\sum_j W(j)}.
 $$
 
-**@eq-joint-normalization** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-joint-normalization`.
+**@eq-joint-normalization** — Equal weight per compatible pair with constant extension count within each local class.
 
 $$
-q_{\mathrm{joint}}(i)=\frac{W(i)e(i)}{\sum_jW(j)e(j)}.
+q_{\mathrm{joint}}(i)=\frac{\Theta(i)}{\sum_j\Theta(j)}
+=\frac{W(i)e(i)}{\sum_j W(j)e(j)}.
 $$
 
-**@eq-log-ratio** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-log-ratio`.
+**@eq-log-ratio** — Exact for positive counts in the specified product comparison.
 
 $$
-L_{ba}=\ln\frac{J(b)}{J(a)}
-=\ln\frac{W(b)}{W(a)}+\ln\frac{e(b)}{e(a)},
+L_{ba}=\ln\frac{\Theta(b)}{\Theta(a)}
+=\ln\frac{W(b)}{W(a)}+\ln\frac{e(b)}{e(a)}.
 $$
 
 ## Part 2 — The Mathematical Foundations

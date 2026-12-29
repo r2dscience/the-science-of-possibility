@@ -10,7 +10,7 @@ book:
     - index.md
     - preface.md
     - note-on-method.md
-    - part: "Part I — The Scientific Origins of R²D"
+    - part: "Part I — The Experimental Origin of R²D"
       chapters:
         - part-01/01-molecular-mechanisms.md
         - part-01/02-boltzmann.md

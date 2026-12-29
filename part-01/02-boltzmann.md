@@ -1,85 +1,109 @@
-# Boltzmann's Unfinished Science
+# What Did Boltzmann Count?
 
-**Boltzmann’s definition has causal consequences.** The novelty is not the logarithm of a multiplicity. It is the priority of the enclosing classification that makes the multiplicity a number of microstates at all. A list of elementary configurations has no unique native macrostate, and a trajectory through that list cannot independently supply the classification it presupposes. R²D makes this logical priority an organizing premise of physical realization. This goes beyond standard use of coarse-graining, while sharing its mathematics.
+In the middle of a paper Ludwig Boltzmann published in 1877 there is a table with fifteen rows. Two of them give the same answer in the last column.
 
-## The definition that precedes the equation
+| Row | Distribution of energy | Labeled arrangements |
+|---:|:---:|---:|
+| 9 | 0001114 | 140 |
+| 11 | 0001222 | 140 |
 
-One of the most productive relationships in science connects entropy with multiplicity:
+Imagine that I have given you seven distinguishable molecules and seven equal units of energy. Give each molecule a number from one to seven. Under each number write down how much energy that molecule receives. A molecule can receive zero. Boltzmann called the resulting assignment a *complexion*.
 
-$$
-S_{\mathrm{phys}}=k_B\ln W.
-$$ {#eq-boltzmann}
+Now sort the seven energies in increasing order. The assignment $4100101$ becomes $0001114$. You can still tell how many molecules have each energy. You can no longer tell me the energy of molecule number one.
 
-The physical entropy is expressed in terms of a dimensionless count $W$. To understand what the equation means, however, we must first specify what is counted. A microstate is a realization compatible with a given macroscopic description. The definition already contains a relationship between two levels of description.
+To reconstruct row 9, choose the molecule that receives four units. There are seven choices. From the remaining six molecules choose three to receive one unit each. There are twenty choices. That leaves three molecules at zero. The product is 140.
 
-R²D takes this relationship as its point of departure. The argument does not depend on denying the microscopic dynamics used in conventional statistical mechanics. It depends on distinguishing the existence of an admissible count domain from the occupation of an element of that domain.
+In row 11 choose the molecule that receives one unit. Choose three of the remaining six to receive two units each. Again the product is 140. Every labeled assignment of the seven units belongs to exactly one of the fifteen rows. Together the rows account for 1,716 assignments.
 
-## Four coins
+Exchange the energies of the first two molecules in $4100101$. We have changed the assignment and preserved row 9. Now take two units from the molecule with four and give one to each of two molecules with one. We have changed the row and preserved its multiplicity.
 
-The four coins are a presentation of an owner-defined domain, not primitive objects from which every later state identity is inherited. Changing the classification can alter native statehood without altering the presented elementary configurations.
+If all I tell you is that the multiplicity is 140, what have I preserved of the difference between the two distributions?
 
-Imagine a boundary that recognizes the head count of four distinguishable binary positions. A subordinate realization is represented by a string such as HHTT. The enclosing state is the head count, which can take five values. The multiplicities are
+<!--page-->
 
-| Head count | 0 | 1 | 2 | 3 | 4 |
-|---|---:|---:|---:|---:|---:|
-| Compatible realizations | 1 | 4 | 6 | 4 | 1 |
+## One more unit of energy
 
-For $N$ independent binary positions under this specified classification,
+Here I extend Boltzmann’s example. Keep the molecule labels. Add one unit to exactly one molecule and leave the other six energies alone. Our new total is eight. We can now count the ways to make this change, and we can count the different arrangements we can have when it is over.
+
+Start with row 9. Each of its 140 arrangements offers seven choices of recipient. That gives 980 histories. In 420 of them the recipient started at zero, since each arrangement had three zeros.
+
+Take the particular endpoint $0011114$, written here in molecule order. Which molecule received the additional unit? Any one of the four molecules now at one could have been at zero. Subtract the unit from any of those four and sort the energies. Each time you recover row 9. For instance, $0001114$ and $0010114$ both lead to the endpoint. The four predecessors differ in which labeled molecule was at zero.
+
+This argument works for every arrangement on that branch. The 420 histories end in just $420/4=105$ different labeled arrangements.
+
+Now begin with row 11. There are again three molecules at zero, so the number of histories on this branch is again 420. The final distribution is $0011222$. There are only two molecules at one from which we can take the unit back. The same 420 histories end in $420/2=210$ arrangements.
+
+We now have a question that might distinguish the two distributions. *Can exactly two histories lead to the same endpoint?* Row 11 has already supplied 210 such endpoints. In row 9 we have yet to find one.
+
+We can finish the comparison by repeating the calculation at each occupied energy level. It is short enough to do in full.
+
+<!--page-->
+
+## What a total can conceal
+
+| Source | Change | Final row | Histories | Per endpoint | Endpoints |
+|:---:|:---:|:---:|---:|---:|---:|
+| 9 | $0\to1$ | 0011114 | 420 | 4 | 105 |
+| 9 | $1\to2$ | 0001124 | 420 | 1 | 420 |
+| 9 | $4\to5$ | 0001115 | 140 | 1 | 140 |
+| 11 | $0\to1$ | 0011222 | 420 | 2 | 210 |
+| 11 | $1\to2$ | 0002222 | 140 | 4 | 35 |
+| 11 | $2\to3$ | 0001223 | 420 | 1 | 420 |
+
+Read across the fifth line. The only molecule at one receives a unit. There are 140 ways for that to happen. At the end there are four molecules at two. Each can be the recipient, leaving 35 distinguishable endpoints. Within a source row the three branches have different final distributions, so we may add their endpoint counts.
+
+Row 9 gives $105+420+140=665$. Row 11 gives $210+35+420=665$.
+
+We have now counted the initial arrangements, the possible histories and the distinct final arrangements. The answers agree at every step. Even a perfect measurement of all three totals would leave the original comparison undecided. Yet the question *Can exactly two histories lead to the same endpoint?* separates the two rows without error. For row 9 the answer is no. For row 11 it is yes.
+
+That is the advantage of asking what a specified change must preserve. When I move one energy unit back, I require the seven energies to recover a particular distribution. I can let the identity of the recipient vary as far as that requirement permits. The number of ways I can do this depends on the distribution I am required to recover.
+
+Boltzmann printed that distribution in the middle column. It tells us what we must preserve in order to count another arrangement as a realization of the same state.
+
+<!--page-->
+
+## The One and the ones
+
+Return to the four attachment sites. For $N$ distinguishable binary sites, with every assignment admitted, the multiplicity of the class with $m$ occupied sites is
 
 $$
 W(m)=\binom{N}{m}.
 $$ {#eq-binomial}
 
-No coin needs to be tossed to calculate this landscape. Changing the occupied string from HHTT to HHHT changes the occupied macrostate from two to three heads. It does not change the number of strings assigned to either class.
+For four sites the five counts are $1,4,6,4,1$. The two fours refer to different classes. One has one attachment to release. The other has three.
 
-The example is deliberately nonphysical at this stage. The binary positions are formal distinctions. Nothing is assumed about their energy, spatial separation, transition rates, or likelihood of being observed. The combinatorics also presupposes that all binary assignments are admissible within this example; a different enclosing compatibility need not admit them all.
-
-> **Figure placeholder 2.1.** Display all sixteen strings grouped into five head-count classes, followed by a multiplicity plot. Highlight two successive occupied strings without changing the plot.
-
-## A finite definition of statehood
-
-For a boundary $B$, let $\Omega_B$ denote its admissible joint realizations and $\mathcal M_B$ its readable state classes. The classification is a map
+Let a boundary $B$ specify a finite domain of distinguishable realizations $\mathfrak M_B$ and the classes $\mathcal M_B$ in which they count together. We express the classification by a map
 
 $$
-\pi_B:\Omega_B\longrightarrow\mathcal M_B.
+\pi_B:\mathfrak M_B\longrightarrow\mathcal M_B.
 $$ {#eq-classification}
 
-The multiplicity of state $i$ is
+The multiplicity of class $i$ is the number of realizations that give $i$,
 
 $$
 W_B(i)=|\pi_B^{-1}(i)|.
 $$ {#eq-fiber}
 
-The inverse image is the set of realizations classified as $i$. These formulas are elementary finite mathematics, but their interpretation is consequential. A realization does not determine the equivalence relation by which it is classified. The boundary supplies that relation.
+In R²D I call the class, with the relationship that defines its membership, the *One*. Its members are the *ones* it counts. In Boltzmann’s table the numeral 140 gives the size of either class in our comparison. To say which One has that size we need the relationship in the middle column.
 
-For the same four binary positions, another boundary might classify parity, rather than head count. It would then recognize two states of eight realizations each. Neither table is an intrinsic property of an individually occupied string. Each expresses a distinct specified classification. In physical applications, the relevant boundary must be identified through the organization and measurements of the system, rather than selected arbitrarily to fit a desired result.
-
-## Why logarithms appear
-
-Logarithms reveal compatible multiplication but do not define independence. The scientific novelty is the owner’s prior product-admission relation, not the mathematical identity that follows.
-
-If two admissible count domains are independently compatible, their joint multiplicity is the product of their multiplicities. If instead there are disjoint alternatives to realize a common state, their counts add. Thus, for independent factors,
+If every realization of one class can accompany every realization of another and distinct pairs remain distinct, their counts multiply. For positive counts the logarithms add,
 
 $$
 W_{AB}=W_AW_B,\qquad \ln W_{AB}=\ln W_A+\ln W_B.
 $$ {#eq-product}
 
-The additive entropy coordinate is therefore a convenient reading of a multiplicative count relation. For finite nonempty classes, this book uses the dimensionless entropy $S=\ln W$, distinguishing it from thermodynamic entropy $S_{\mathrm{phys}}$ with units. Physical mappings and ensemble-specific entropy expressions require their own conditions.
+This gives a dimensionless additive measure $S=\ln W$. In the familiar modern microcanonical expression, Boltzmann’s constant supplies the physical entropy scale,
 
-Independence is important. Two locally available alternatives need not be jointly compatible. For a fixed enclosing class, one generally has to count the allowed combinations, not blindly multiply marginal multiplicities. This restriction becomes central in the next chapter and in the recursive theory developed in Part II.
+$$
+S_{\mathrm{phys}}=k_B\ln W.
+$$ {#eq-boltzmann}
 
-## What remains unfinished
+Knowing $\ln 140$ still leaves us looking for the middle column.
 
-Conventional statistical mechanics already uses boundary conditions, ensembles, conserved quantities, and constraints to define accessible states. R²D does not claim to discover those mathematical practices. Its proposed departure is to promote their count-defining role to the foundation of scientific statehood and causal organization.
+The priority I assign to the middle column is the R²D reading of this example. The enclosing relationship determines which substitutions preserve one state. It also determines whether every pairing used in the product is possible. What becomes of the larger count if we change only that relationship?
 
-A microscopic dynamical law can generate a sequence through a specified state space. But its ability to generate a sequence is not an explanation of why the state space has the specified classification. The two mathematical tasks are different. At fixed $\Omega_B$ and $\pi_B$, no sequence of realizations can change @eq-fiber. A physical process may change the enclosing relation, but then the count domain or classification has changed as well.
+<!--sources-->
 
-This is the first general result needed by R²D: occupancy and multiplicity can vary independently in the sense that occupancy may change while the entire multiplicity landscape remains fixed.
+## Sources and further reading {.unnumbered}
 
-It does not establish a time evolution, a transition rate, or the second law. Those require further structure. It does establish that an account of change cannot replace the relation that makes that change countable.
-
-## Further reading
-
-- [R²D Canon, Part I, §§3.1–3.3 and Appendix A](https://r2dscience.github.io/r2d-canon-publication/canon/part-i.html).
-- Gibbs, J. W. (1902). *Elementary Principles in Statistical Mechanics*. Yale University Press.
-- Boltzmann, L. (1877). On the relationship between the second law of the mechanical theory of heat and probability theory (original German paper; English translation bibliographic details to be completed).
+L. Boltzmann (1877), English translation by K. Sharp and F. Matschinsky, [*Entropy* **17**, 1971–2009 (2015)](https://doi.org/10.3390/e17041971), §I, p. 1978. The initial rows are Boltzmann’s. The comparison across energy totals follows [R²D Addendum 177](https://github.com/r2dscience/r2d-canon-publication/blob/a42bdef8d2788c4e0bb7e25486be841d745fc530/addenda/addendum-177-what-did-boltzmann-count.md), §§177.1–3. [Addendum 172](https://github.com/r2dscience/r2d-canon-publication/blob/a42bdef8d2788c4e0bb7e25486be841d745fc530/addenda/addendum-172-what-does-multiplication-preserve.md) discusses the conditions for multiplication across boundaries.
