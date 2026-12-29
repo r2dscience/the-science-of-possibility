@@ -1,66 +1,70 @@
 # A Boundary Defines a Count {#sec-boundary-count}
 
-Part I began with a distinction between the molecules that participate in a process and the organization that defines their participation. We now develop the mathematical architecture of that distinction. Throughout this part, all counts and their logarithmic coordinates are dimensionless. No physical clock, ruler, energy or particle is assumed.
+I photograph a muscle before and after an exchange of attachments. Two cameras take the second picture. Both show sites 1 and 3 occupied. How many times did the muscle arrive at that arrangement?
 
-**Native identity is not inherited.** The boundary is the owner of the native distinction, not a label attached afterward to a collection of persistent entities. This rejects the premise that one universal microscopic inventory must remain the operative inventory at every scale. An identity can be real and readable at one boundary without remaining native at the next; the following definitions specify this precisely.
+The shutter counts will be of little help. I can make a hundred copies of the second picture. I can also wait for the muscle to leave that arrangement and return, and obtain a photograph indistinguishable from the first hundred.
 
-## The native count domain
+Something about the identity of a return has to be supplied before any of these pictures can enter a count of returns. In Part I we were able to set that difficulty aside for a while. We wrote down six arrangements of two attachments and dealt with each once. We have now come to the word *once*.
 
-A boundary is the owner of a specification of compatible realizations and their readable classification. Denote the boundary at level $n$ by $B_n$, its native microstate domain by $\mathfrak M_n$, and its readable macrostate classes by $\mathcal M_n$. Its classification is
+## The unit of a count
+
+A count boundary $B_n$ specifies a comparison. It determines which joint realizations of the immediately subordinate peers are admissible, which of them are distinct and which count together as a readable state. A peer here is one of the subordinate contributions compared at the same level. The index $n$ locates the comparison in a hierarchy. It has no units of length or time.
+
+The readable state is a *macrostate* relative to $B_n$. One compatible joint realization is a *microstate*. Two microstates can be distinct in the count even when the boundary reads only their common class. These are roles. To ask which of two sites bears an attachment I have to distinguish the sites. To ask which of two muscles bears a load I may have to distinguish whole muscles in exactly the role the sites played in the first comparison.
+
+Write $\mathfrak M_n$ for the set of native microstates and $\mathcal M_n$ for the readable classes. The classification is
 
 $$
 \pi_n:\mathfrak M_n\longrightarrow\mathcal M_n.
 $$ {#eq-native-class}
 
-The native multiplicity is
+For a finite domain the native multiplicity and its logarithmic coordinate are
 
 $$
 W_{n,i}=|\pi_n^{-1}(i)|,\qquad S_{n,i}=\ln W_{n,i}.
 $$ {#eq-native-count}
 
-The logarithm is defined for nonempty classes. An empty fiber means incompatibility, not an occupied state of very small probability. The mathematical order is important: the domain and classification are specified before their cardinalities are calculated. A number does not tell us which distinctions constitute its count.
+The vertical bars count distinct members. The inverse image, sometimes called the fiber of $i$, consists of precisely those realizations classified as $i$. If we include a proposed label with no realization, its count is zero. Its logarithm is undefined. An empty place that *can* be occupied is quite a different matter.
 
-Return to four binary positions. With all assignments admitted, head count defines five classes with multiplicities $1,4,6,4,1$. Parity would instead define two classes with eight realizations each. A third boundary might distinguish the first two positions from the last two and classify by the ordered pair of head counts. All three descriptions are mathematically legitimate; they answer different questions. The physical organization of an experiment, not a preference for a particular numerical result, must determine which description is relevant.
+## From a description to a member
 
-## Native identification before classification
+Suppose the two attached sites can be entered on a form in either order. A technician can write $13$ or $31$ for the photograph I described. A second form has the four boxes of Chapter 1. On it the technician writes $1010$.
 
-The distinction between a record and a native state becomes essential when we describe one boundary using records collected at another. Let $D_B$ be an admitted presentation domain. The owner may identify several records as one native realization, through a map $\rho_B:D_B\to\mathfrak M_B$. The readable classification acts on the native domain, not necessarily on the raw records.
+| Presentation | Native arrangement | Number attached |
+|:---|:---:|---:|
+| List $13$ | $1010$ | 2 |
+| List $31$ | $1010$ | 2 |
+| Boxes $1010$ | $1010$ | 2 |
+| List $24$ | $0101$ | 2 |
+
+The four lines illustrate three counts. There are four records, two distinct arrangements in the records and one total. The complete class with that total still admits six arrangements.
+
+Let $D_B$ contain all the presentations admitted for a comparison. A map $\rho_B$ identifies presentations that give the same native realization. It is a *surjection*, meaning that every native realization has at least one presentation. A second map classifies those realizations.
 
 $$
-D_B\overset{\rho_B}{\longrightarrow}\mathfrak M_B
-\overset{\pi_B}{\longrightarrow}\mathcal M_B.
+D_B\xrightarrow{\rho_B}\mathfrak M_B\xrightarrow{\pi_B}\mathcal M_B.
 $$ {#eq-identification}
 
-For example, two records that differ only by the order in which a completed local return was documented may represent the same native realization at a boundary that does not distinguish recording order. The number of records need not equal the native multiplicity. Conversely, if order is a distinction owned by the boundary, those records may be distinct. We cannot settle the question from the records alone.
-
-> **Figure placeholder 5.1.** Three levels: presentation records, native identifications, and macrostate fibers. Show duplicate records collapsing under one owner but not under another.
-
-## Three kinds of count
-
-The distinction is not terminological: equal possible counts can accompany different occurrence and occupancy counts. A statistical description that identifies them erases the precise relation the R²D realization postulates are intended to address.
-
-The possible count is only one of the quantities needed for a science of realization. Part I of the canon separately defines the occurrence count $\nu_{n,i}$ and realized occupancy $c_{n,i}$. Their logarithmic coordinates are
+To count class $i$ from this collection take the set of distinct images,
 
 $$
-\tau_{n,i}=\ln\nu_{n,i},\qquad G_{n,i}=\ln c_{n,i}.
-$$ {#eq-occ-occup}
+W_B(i)=\left|\{\rho_B(d)\mid d\in D_B,\ \pi_B(\rho_B(d))=i\}\right|.
+$$ {#eq-compat-native}
 
-Here and below, positive counts are required when using logarithmic ratios. $G$ is not yet Gibbs free energy, $\tau$ is not time, and $c_{n,i}$ is not a propagation speed. A possibility is a compatible native realization; an occurrence is a realization counted as having occurred. Occupancy describes the realized structural distribution. These distinctions prevent an observed occupancy from being mistaken for either the number of available possibilities or the number of occurrences by which occupancy is realized.
+The assumption that every member is represented matters. Four lines from an experiment establish at most the part of the class they cover. Even a list containing an entry for every member can distort the count if we retain duplicate descriptions. Suppose there is one form for each of the six arrangements and two additional forms for $1010$. Equal sampling of the eight forms gives that arrangement three eighths of the weight. Equal sampling of the arrangements gives it one sixth.
 
-As a simple bookkeeping illustration, six compatible two-head assignments may be represented by an occurrence tally of sixty and a separately read occupancy of twelve. The numbers are not interchangeable; their relation requires a specified realization rule. The illustrative tallies are not a physical experiment or a proposed kinetic model.
+Now imagine the two digits on the form report *which attachment came first*. A load might be supported in one order and lost in the other. The entries $13$ and $31$ can then be different native histories. Erasing order on the grounds that it was irrelevant to the previous experiment would destroy the very comparison we set out to make.
 
-## Oriented distinguishability
+## What the boundary contributes
 
-A readable transition $i\to k$ has an oriented distinguishability interval $\lambda_{n,i\to k}$. Reversing the read reverses its sign:
+I can calculate the number six by choosing two of four sites. To do so I have already used a great deal of structure. I have four distinguishable places. Each may contribute once. All six pairs are possible. Their order of inscription is immaterial. The physical assertion that all the pairs can support a given load would require a further comparison with the load.
 
-$$
-\lambda_{n,k\to i}=-\lambda_{n,i\to k}.
-$$ {#eq-oriented-lambda}
+This is the sense in which R²D puts the *One* before the *ones*. The enclosing multiplicity specifies what a member is and which other members can replace it. We may enumerate those members in any order. We must know the criterion for membership even to make the first entry.
 
-A unit adjacent head-count step is a convenient choice for the coin example. This does not assign meters to a head-count difference. Nor does the existence of an interval require that it be retained as useful output. Distinguishability precedes physical calibration and productive constraint.
+The distinction persists when a boundary changes. A class can become a single alternative of the next comparison. The new comparison can preserve a distinction absent from an old record, or cease to distinguish a difference that once mattered. Which of these happens is a question about the two enclosures. No amount of copying or deleting records in my laboratory settles it.
 
-## What the definition establishes
+Take the two pictures with which I began. If they are two views of one passage, the passage has occurred once. If they show two passages, they can record two occurrences of exactly the same alternative. We have learned how to count that alternative among the possibilities. What has to return for us to give it a second tally?
 
-At fixed owner, changing the occupied realization does not change the native count landscape. Changing the owner can change native identity, classification, and admissibility. Both statements are finite mathematical consequences of the specification. The physical proposition of R²D is that this enclosing ownership is fundamental to organized realization. The subsequent postulates tell us how the possible, occurred, and occupied counts are related.
+## Sources and further reading {.unnumbered}
 
-**Canon reading:** Part I, §§3.1–3.4 and Appendix C; Addendum 120 (native identification and boundary-owned counting).
+[Canon, Part I](https://github.com/r2dscience/r2d-canon-publication/blob/292a2ca3ceee8a6962ac679f04bd7b90026c756c/canon/part-i.md), §§3.1–3.2 and Appendix C, defines the native count. [Addendum 167](https://github.com/r2dscience/r2d-canon-publication/blob/292a2ca3ceee8a6962ac679f04bd7b90026c756c/addenda/addendum-167-multiplicity-before-geometry.md), §§167.1–3, develops the dependence of a unit on its comparison. [Addendum 233](https://github.com/r2dscience/r2d-canon-publication/blob/292a2ca3ceee8a6962ac679f04bd7b90026c756c/addenda/addendum-233-mathematics-before-occupancy.md), §233.1, distinguishes a possible member from a tally of its appearances.

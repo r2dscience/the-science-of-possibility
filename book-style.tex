@@ -1,0 +1,15 @@
+\usepackage{etoolbox}
+\renewcommand*{\partformat}{}
+\renewcommand*{\addparttocentry}[2]{\addtocentrydefault{part}{}{#2}}
+\makeatletter\renewcommand*{\@pnumwidth}{2.5em}\makeatother
+\addtokomafont{part}{\color{teal}}
+\addtokomafont{title}{\color{teal}\Huge}
+\publishers{\includegraphics[width=.80\linewidth]{figures/six-pairs.png}\\[1.4em]\sffamily\small AUTHOR REVIEW EDITION}
+\setlength{\emergencystretch}{2em}
+\AtBeginEnvironment{longtable}{\small\setlength{\tabcolsep}{3pt}}
+\RedeclareSectionCommand[beforeskip=5pt,afterskip=14pt]{chapter}
+\addtokomafont{chapter}{\color{teal}}
+\setkomafont{section}{\sffamily\bfseries\large}
+\setkomafont{subsection}{\sffamily\bfseries\normalsize}
+\setkomafont{caption}{\sffamily\small}
+\raggedbottom

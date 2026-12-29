@@ -1,83 +1,58 @@
 # Terminology and Notation {.unnumbered}
 
-This register applies to the eight parts of this book. The controlling primitive meanings are those of the September 25, 2026 Part I canon. A chapter may introduce a local mathematical or physical symbol with the same letter as a canonical variable; the domain, indices and definitions control its meaning. The notation below is an editorial reference, not a new set of axioms.
+Symbols refer to the comparison in which they are defined. In particular, the subscript on a count tells us what the count belongs to. Logarithms are natural and require positive arguments. A class can have positive possible count while its occupancy is zero.
 
-## Integrated glossary
+## The unit and the reading
 
-| Term | Symbol | Meaning and scope | Chapters |
-|---|---|---|---|
-| Boundary / enclosing owner | $B_n, B_J$ | Defines native identity, admission and readable classes; not necessarily a geometric surface. | 5, 9, 44 |
-| Native realization domain | $\mathfrak M_B$ | Compatible joint realizations of immediately subordinate peers, as identified by the owner. | 5, 44 |
-| Presentation domain and native identification | $D_B,\rho_B$ | Records may map many-to-one to native realizations; count the image, not duplicate presentations. | 5, 9, 44 |
-| Readable classification | $\pi_B,\mathcal M_B$ | Map from native realizations to macrostates; each fiber defines a multiplicity. | 2, 5 |
-| Native multiplicity | $W_{n,i}$ | Possible count; not occurrence, occupancy or probability. | 5–7 |
-| Native entropy coordinate | $S_{n,i}=\ln W_{n,i}$ | Dimensionless logarithm of positive native multiplicity. Thermodynamic entropy is separately calibrated. | 5, 19 |
-| Enclosing-compatible count | $\Theta_{J\mid B,i}$ | Number of enclosing native realizations compatible with a specified local class. | 3, 6 |
-| Mean compatible extension | $K_{J\mid B,i}=\Theta/W$ | Mean extension multiplicity per native possibility; not kinetic energy. | 6 |
-| Possibility coordinate | $P=\ln K$ | Logarithmic extension multiplicity. General possibility is the admitted domain, not just this coordinate. | 6–7 |
-| Occurrence count | $\nu_{n,i}$ | Count of realized occurrences of a state; never physical frequency by notation alone. | 5, 7 |
-| Occurrence coordinate | $\tau_{n,i}=\ln\nu_{n,i}$ | Dimensionless; not elapsed time. | 5, 7, 10 |
-| Structural occupancy | $c_{n,i}$ | Realized occupancy, distinct from occurrence and possible multiplicity. | 5, 7 |
-| Log occupancy | $G_{n,i}=\ln c_{n,i}$ | Dimensionless structural coordinate, not Gibbs free energy. | 5, 7 |
-| Distinguishability interval | $\lambda_{n,i\to k}$ | Oriented count-level distinction; not intrinsically a distance or wavelength. | 5, 13 |
-| Enclosing constraint | $C_{n+1}$ | Enclosing opposition to distinguishable change; total and productive/background components must be distinguished. | 7, 10–11 |
-| Retention | $\Delta R$ | Signed retained coordinate across a transition; use the constraint component appropriate to the mapping. | 7–8, 43 |
-| Asymmetry | $\Delta A=\Delta P-\Delta R$ | Remaining oriented possibility after retention, not geometric area or electromagnetic potential. | 7–8 |
-| Structural macrostate | $i^*\in\arg\max_i c_i$ | Maximal occupancy class; pairwise equality is not necessarily global mode exchange. | 7 |
-| Local return and compatible closure | $\mathcal R_n,\mathcal C_{n,a}$ | Return of native structural classification; closure compatible with the designated enclosing occurrence. | 8–10 |
-| Enclosing occurrence and recursive carry | $\chi_{n+1},\kappa_n$ | Enclosing occurrence defines compatible local closures; carry is reclassification, not reverse causation or transport. | 9–10 |
-| Positive occurrence extent | $\tau_{n,a,\mathcal C}$ | Sum of absolute leg occurrence differences; distinct from signed net occurrence difference. | 10 |
-| Directional efficiency | $\eta_{\mathcal C}$ | Ratio of opposed realized occurrence counts in a declared orientation. | 8, 11 |
-| Occurrence-count loss | $L_{\nu,\mathcal C}=-\ln\eta_{\mathcal C}$ | Nonreciprocal efficiency, not destruction of raw counts. | 8, 11 |
-| Background count / increment | $b,\delta_{\mathcal C}\Phi$ | Realized nondirectional background and its logarithmic change; not electromagnetic radiation or a probability. | 11–12 |
-| Background recurrence | $N^\Phi$ | Reference-beat count in an explicitly comparable interval; not b or a physical rate. | 12–13, 16 |
-| Completed closure recurrence | $N_{\mathcal C},N_\pm$ | Count of completed returns in a stated record; not state occurrence or occupancy. | 16, 45 |
-| Orientation-even / odd response | $N_{\mathrm{even}},N_{\mathrm{odd}}$ | Sum and difference of opposed complete recurrence counts; even activity may persist at zero odd response. | 16 |
-| Spatial and clock calibration | $L_\Phi,t_\Phi,f_\Phi$ | Physical ruler, beat duration and frequency. A scale-free landscape alone supplies none of these units. | 12–14 |
-| Motion read | $u,v=L_\Phi f_\Phi u$ | Dimensionless relative comparison and calibrated velocity; not an independently possessed primitive object property. | 14, 25 |
-| Readability / sufficient interface | $q,F$ | A response survives a read iff constant on its fibers. | 9, 18, 44 |
-| Epistemic projection (EP) | EP | Representation of an enclosing relation; computation of a count is distinct from native count organization. | 18, 44, 47 |
-| Quantum horizon | Q | Recurrence remains readable without jointly readable subordinate distinction/geometry. Not all distinctions disappear. | 17, 30 |
-| Gravitational horizon | G (label) | Retained distinction remains readable while relevant enclosing recurrence is unavailable. Not all clocks disappear. | 17, 37 |
-| Thermal joint readability | — | Regime in which the relevant distinction and recurrence can both be read. | 12–17 |
-| Physical free energy and entropy | $G^{\mathrm{th}},\Sigma$ | Dimensional state functions; distinguish from log occupancy G and native S. | 15, 20 |
-| Mass and rest energy | $m,E_0=mc^2$ | Orientation-even boundary coupling and its calibrated invariant energetic read. | 15, 38 |
-| Physical frequency and light speed | $f,c$ | Hz and m/s, respectively; distinguish f from native occurrence count and c from indexed occupancy. | 13, 31, 35 |
-| Physical kinetic energy | $K_{\mathrm{kin}}$ | Observer-relative additional energetic read; not compatible extension K. | 15, 25, 38 |
-| Geometric area | $\mathcal A$ | Physical area, distinct from dimensionless asymmetry A. | 13, 39–41 |
-| Electromagnetic connection | $\mathcal A_{\mathrm{EM}}$ | Selected physical connection, not geometric area or asymmetry. | 35 |
-| Quantum representation | $\psi,\rho_Q,P_j$ | Amplitude, density operator, projector; downstream physical representation, not native count. | 32–34 |
-| Controller goal and read | $G_{\mathrm{goal}},r_A$ | Goal subset and observation classification; not canonical log occupancy or retention. | 45–46 |
-| Functional consciousness | — | Proposed use of retained experience to constrain prospective reads and actions; not evidence of phenomenal awareness. | 46 |
+| Term | Meaning | Chapters |
+|:---|:---|:---|
+| Boundary $B_n$ | The comparison that specifies native identity, admissible joint realizations and readable classes. It may be expressed physically by a surface, a load or a reference condition. | 2, 5 |
+| One and ones | The enclosing multiplicity and the subordinate alternatives it counts together. The identity of the One includes the relationship defining membership. | 2, 5–6 |
+| Presentation $D_B$ | Descriptions supplied to the boundary. The map $\rho_B$ identifies descriptions of the same native member. | 5 |
+| Native domain $\mathfrak M_n$ | The distinct compatible joint realizations of the immediately subordinate peers. Each is a microstate relative to this boundary. | 5 |
+| Classification $\pi_n$ | The map from native members to readable macrostates in $\mathcal M_n$. A fiber consists of all members giving the same reading. | 2, 5 |
+| Native multiplicity $W_{n,i}$ | The number of members in the fiber of class $i$. Its log coordinate $S_{n,i}$ is dimensionless. | 5, 8 |
+| Replacement | The One replaces its compatible subordinate ones in an enclosing count. A completed realization acquires a new count identity. | 4–6 |
+| Closure $\mathcal C_{n,a}$ | A return of the specified native relationship of peer $a$ admitted in the enclosing comparison. | 6, 10 |
+| Occurrence $\chi_{n+1}$ and carry $\kappa_n$ | The enclosing occurrence defines the permitted peer closures. Carry reads an admitted completion across the boundary. | 6, 11 |
+| Recovery | A requested answer is recoverable when all cases compatible with the available record agree on it. | 7, 20, 48 |
+| Response profile | Answers to a specified family of tests. Their distinct profiles give the minimum label count when every test applies to every case. | 7, 48 |
 
-## Notation conventions for revision
+## Realization and recurrence
 
-- Use boundary and peer indices whenever the ownership of a count is consequential. Suppress indices only in a declared common comparison. A native count and a presentation count are different unless native identification is established.
-- Use natural logarithms. A possible class of zero multiplicity is inadmissible; a class of zero realized occupancy can still be possible. Never evaluate a logarithm of zero as a finite value. Use exact finite differences and explicit domains at endpoints.
-- Reserve indexed $c_{n,i}$ for occupancy, unindexed physical $c$ for light speed in a declared vacuum mapping. Prefer $f$ for physical frequency and $\nu$ for occurrence count. Use $t$ for physical time and indexed $\tau$ for log occurrence; local remaining-time variables must be explicitly declared.
-- Use $S$ for dimensionless native entropy, $\Sigma$ for dimensional entropy, $G$ for log occupancy and $G^{\mathrm{th}}$ for thermodynamic Gibbs free energy. In gravitational formulas $G_{\mathrm{N}}$ (or locally defined Newton's $G$) is the gravitational constant. Distinguish $K$ extension multiplicity from kinetic energy by a subscript or local definition.
-- Reserve $A$ for R²D asymmetry where possible; $\mathcal A$ denotes physical area, $\mathcal A_{\mathrm{EM}}$ a connection. A local action set or chemical species A is not the canonical asymmetry. Use $\rho_B$ for native identification, $\rho_Q$ for a density operator, and locally declared $\rho$ for mass density or recurrence ratio.
-- Do not identify productive retention with total constraint in a physical mapping without checking the controlling canon passage and the stated scope. A background increment is not automatically the dissipative constraint times an interval.
-- Distinguish orientation-even recurrence from directed closure. The R²D law for a specified constrained enclosing occurrence does not generate symmetric background activity by itself.
-- Distinguish a possible record from an occurrence. A history is a representation or a complete admitted record; an occurrence is a realized possibility. A model branch is not an occupied world.
-- State when a physical relation is calibrated, a conventional input, or a conditional correspondence. An exact identity in one owner does not imply universal preservation across owners.
+| Quantity | Reading and scope | Chapters |
+|:---|:---|:---|
+| $\Theta_{n+1\mid n,i}$ | Total enclosing count compatible with local class $i$ in the selected comparison. | 3, 8 |
+| $K_i=\Theta_i/W_i$ | Mean compatible extensions per native member. The local symbol $e_i$ has this role in the early examples. | 3, 8 |
+| $P_i=\ln K_i$ | Possibility coordinate. It measures what the enclosing count contributes per local alternative. | 8 |
+| $\nu_{n,i},\ \tau_{n,i}$ | Realized state occurrence count and its logarithm. Distinguish this count from a calibrated frequency. | 9 |
+| $c_{n,i},\ G_{n,i}$ | Structural occupancy and its logarithm. Physical Gibbs free energy has its own units. | 9, 22 |
+| $\lambda_{n,i\to k}$ | Oriented interval of distinguishability. Its physical interpretation requires a reference. | 9, 13–19 |
+| $\Delta R$ | Signed local retention $C_{n+1}^{\mathrm{out}}\lambda_{n,i\to k}$. | 9–11 |
+| $\Delta A$ | Local asymmetry $\Delta P-\Delta R$. Sum the contributions from the actual contexts around a closure. | 9–10 |
+| $C_{n+1}$ | Total enclosing constraint, the sum of productive $C^{\mathrm{out}}$ and background-associated $C^\Phi$. Both enter P4. | 11 |
+| $N_a,\ N_\chi$ | Completed recurrences of one representative peer and the enclosing transition in the same domain $\mathcal D_R$. | 11 |
+| $\rho_a=N_\chi/N_a$ | Recurrence ratio for $N_a>0$. A zero numerator is allowed. Here $\rho_a$ is distinct from a presentation map. | 11 |
+| $\nu_H,\nu_L,\eta$ | Positive opposed completed-leg counts oriented so that $\eta=\nu_L/\nu_H\leq1$. State log differences can telescope even when $\eta<1$. | 10, 12 |
+| $L_\tau$ | Directional occurrence-count loss $-\ln\eta$. The marked construction preserves every marked comparison. | 10, 12 |
+| $b^\pm,\delta_{\mathcal C}\Phi$ | Background counts before and after, and the log of their ratio. P5 identifies this increment with $L_\tau$. Equating it to $C^\Phi\lambda$ would require another premise. | 11–12 |
+| $B_\alpha,B_\omega$ | The least and the greatest presently realized boundaries of P6. The open upper path supplies the stipulated orientation. | 12, 17 |
 
-## Claim-status vocabulary
+## Physical comparisons
 
-**Definition:** fixes the meaning of a quantity. **Exact consequence:** follows from stated definitions and premises. **Postulate:** a stipulated R²D realization relation. **Conditional construction:** an existence or reconstruction result given specified additional data. **Physical mapping:** connects a defined count relation to measured quantities under a specified calibration. **Empirical result:** observation or independently tested relationship. **Hypothesis:** proposed relation requiring further mathematical or experimental assessment. A chapter may contain several of these statuses; the register does not assign a single status to an entire discipline.
+| Reading | What the comparison preserves | Chapters |
+|:---|:---|:---|
+| Area before radius | An enclosing count and its reference determine the subordinate geometric interpretation. Distinguish a count area, a calibrated surface and an area swept in an orbit. | 14, 42–45 |
+| Correspondence | Which entries belong together. At fixed margins a two-by-two table has one independent remaining contrast. | 15, 44, 50 |
+| Clock | Specified recurring comparison with a reference that can distinguish the required number of returns. | 16–18 |
+| Orientation-even and orientation-odd | Sum and signed difference of opposed counts. A zero difference can accompany continued activity. | 18, 28, 41 |
+| Physical calibration | Assignment of units by identified comparisons. Here $c$ in a vacuum relation is a speed, $f$ a frequency and $h$ Planck’s constant. | 18–22, 33, 41 |
+| $F_0,a_H,d,N$ | Isometric force, shortening heat per distance, working interval and participating switches in one specified mechanical ensemble. | 19, 23 |
+| Quantum horizon | A recurrence remains readable while a specified subordinate identity is lost to that observing boundary. | 20, 32 |
+| Gravitational horizon | Area remains readable while the directed recurrence linking the observing boundary to its enclosing occurrence cannot be recovered from the surviving record. A local clock may continue to operate. | 20, 40, 47 |
+| EP projection | Epiphenomenological projection assigns organizing agency to a readable consequence after its enclosing relationship has been omitted. A useful representation alone makes no such inference. | 3, 20, 43 |
+| Complete mode | A fully specified orbital and spin alternative in the chosen resolution. One spatial orbital may contain distinct complete modes. | 37–39 |
+| Viable action | An action meeting the goal in all cases admitted by the current observation. Predicting every consequence can demand more distinctions. | 49 |
+| Experience and playback | Experience is a modification retained across closure. Introspection reads it. Consciousness in the R²D account involves operative playback of experience. | 50–51 |
 
-For further authority and scope distinctions see Canon Part I and Addenda 86, 89, 105, 120–122, 131–152.
-
-
-## Distinguishing the accounts during scientific review
-
-| Term | Meaning in this book |
-|---|---|
-| Constituent-first sufficiency | The claim that independently specified subordinate states or mechanisms are sufficient to define the enclosing compatibility and its organizing direction. The book challenges this claim, not every conventional use of a constituent model. |
-| Boundary-owned organization | The R²D premise that the enclosing owner defines native identification, admission and the compatible realizations of its state. |
-| Physical correspondence | Agreement between an explicitly specified mathematical construction and a measured physical relationship under declared calibration conditions. Not proof of an ontology. |
-| Distinct scientific consequence | A mathematical insufficiency, changed admissibility, new explanatory relation, or independently testable physical difference that follows from the stated premises. |
-| Symmetric background hypothesis | Enclosing orientation-even recurrence sustains compatible reciprocal activity; the local completed-return count is a different count from the background recurrence. |
-| Gravitational inversion hypothesis | Invariant rest energy reads background-organized retained coupling at the gravitational horizon; the common native rule and energetic calibration remain under investigation. |
-
-A conventional coordinate can be retained as a physical read while its proposed primitive ontology is rejected. The word *inconsistent* is reserved for a stated incompatibility of premises or a demonstrated logical contradiction, not merely for an open calibration problem.
+The equation register records the conventions of individual chapters. The same letter can be used for an energy, a count or a direction in separate calculations. The domain and the units decide which meaning applies.

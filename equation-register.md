@@ -1,1307 +1,814 @@
 # Equation Register {.unnumbered}
 
-This is the second-draft manuscript equation index, generated from the actual chapter files. Each entry preserves the chapter's equation identifier and expression and supplies a provisional status for editorial review; the chapter specifies the distinct R²D scientific consequence and the role of any imported physical relation. Cross-references point to the original numbered equations; copies below are unnumbered. The original chapter establishes domains, definitions and assumptions. An equation listed as a physical relation may be an established conventional input, a calibrated read, or a conditional consequence; consult its chapter before using it as a premise.
+Each entry links to the numbered display in the chapter that establishes its domain. The italic text identifies what kind of statement it is. The short label follows the equation through revisions. Source notes at the end of the corresponding chapter link to the technical basis or the experimental paper.
 
-## Canonical dependency spine
+The six realization postulates appear in Chapters 9–12. P6 states limits and the assignment of causal orientation in words in Chapter 12. The count law P4 uses completed recurrences. Its retained source label for the count definitions is eq-closure-extent.
 
-| Step | Location | Dependency |
-|---|---|---|
-| Native domain and multiplicity | @eq-native-class, @eq-native-count | Owner and classification declared before counting. |
-| Enclosing possibility | @eq-possibility-difference, @eq-complete-support | Exact logarithmic identity for positive compatible counts. |
-| Postulate 1 | @eq-proportional-realization | Proportional state-occurrence realization. |
-| Postulate 2 | @eq-occupancy-postulate | Asymmetry-biased occupancy; retention defined in @eq-retention-asymmetry. |
-| Postulate 3 | @eq-finite-efficiency | Identification of finite opposed product with directional realized efficiency. |
-| Recursive carry | @eq-causal-carry | Causal definition distinct from reclassification. |
-| Postulate 4 | @eq-r2d-law | Normalized geometry for corresponding enclosing occurrence and representative peer closure. |
-| Postulate 5 | @eq-second-law-r2d | Logarithmic background increment and occurrence nonreciprocity. |
-| Postulate 6 | Chapter 11, terminal orientation | Open terminal path; stated in prose rather than as a numbered equation. |
-| Calibration | @eq-spatial-calibration, @eq-temporal-calibration, @eq-velocity-read | Background supplies physical units. |
-| Projection | @eq-projection-test | A retained response must factor through the specified read. |
+## The Experimental Origin of R²D
 
-## Numbered equation inventory
+### 1 · What Determines the Force of a Muscle?
 
-## Part 1 — The Experimental Origin of R²D
+@eq-phosphate-balance · *Theorem* · `eq-phosphate-balance`  
+Difference of the phosphate-release balances at fixed temperature and fixed activities of the other participants.
 
-### Chapter 1 — What Determines the Force of a Muscle?
+@eq-atp · *Physical law* · `eq-atp`  
+Biochemical free energy of ATP hydrolysis at the specified standard state and water activity.
 
-**@eq-phosphate-balance** — Difference of the phosphate-release balances at fixed temperature and fixed activities of the other participants.
+@eq-force-scale · *Calibration* · `eq-force-scale`  
+Reversible mean force for a specified, fully coupled step with positive displacement.
 
-$$
-\mu_{\mathrm{mech},2}-\mu_{\mathrm{mech},1}=-RT\ln\frac{a_2}{a_1}.
-$$
+@eq-pv · *Physical law* · `eq-pv`  
+Work done by a gas along a quasistatic closed path.
 
-**@eq-atp** — Biochemical free energy of ATP hydrolysis at the specified standard state and water activity.
+### 2 · What Did Boltzmann Count?
 
-$$
-\Delta_r G=\Delta_r G^{\circ\prime}+RT\ln\frac{a_{\mathrm{ADP}}a_{\mathrm{P_i}}}{a_{\mathrm{ATP}}}.
-$$
+@eq-binomial · *Theorem* · `eq-binomial`  
+All binary assignments at distinguishable sites are admitted.
 
-**@eq-force-scale** — Reversible mean force for a specified, fully coupled step with positive displacement.
+@eq-classification · *Definition* · `eq-classification`  
+The boundary specifies the finite native domain and its classification.
 
-$$
-F_{\mathrm{rev}}=\frac{g}{d}.
-$$
+@eq-fiber · *Theorem* · `eq-fiber`  
+Cardinality of the class defined by the specified reading.
 
-**@eq-pv** — Work done by a gas along a quasistatic closed path.
+@eq-product · *Theorem* · `eq-product`  
+Every pair is admitted and distinguished. Additivity of logarithms requires positive counts.
 
-$$
-W_{\mathrm{cycle}}=\oint p\,dV.
-$$
+@eq-boltzmann · *Physical law* · `eq-boltzmann`  
+Physical microcanonical entropy in the conventional normalization for a nonempty class.
 
-### Chapter 2 — What Did Boltzmann Count?
+### 3 · The Observational Inversion
 
-**@eq-binomial** — All binary assignments at distinguishable sites are admitted.
+@eq-extension · *Theorem* · `eq-extension`  
+Complete counts when each member of a given local class admits the same number of extensions.
 
-$$
-W(m)=\binom{N}{m}.
-$$
+@eq-reservoir · *Construction* · `eq-reservoir`  
+Exact with additive energy and all compatible pairs admitted and distinguished.
 
-**@eq-classification** — The boundary specifies the finite native domain and its classification.
+@eq-canonical · *Approximation* · `eq-canonical`  
+Canonical weights from equal joint weighting and the first-order large-reservoir approximation.
 
-$$
-\pi_B:\mathfrak M_B\longrightarrow\mathcal M_B.
-$$
+### 4 · Possibility Before Probability
 
-**@eq-fiber** — Cardinality of the class defined by the specified reading.
+@eq-normalization · *Definition* · `eq-normalization`  
+Equal weight per member of a finite nonempty domain partitioned into classes.
 
-$$
-W_B(i)=|\pi_B^{-1}(i)|.
-$$
+@eq-joint-normalization · *Definition* · `eq-joint-normalization`  
+Equal weight per compatible pair with constant extension count within each local class.
 
-**@eq-product** — Every pair is admitted and distinguished. Additivity of logarithms requires positive counts.
+@eq-log-ratio · *Theorem* · `eq-log-ratio`  
+Exact for positive counts in the specified product comparison.
 
-$$
-W_{AB}=W_AW_B,\qquad \ln W_{AB}=\ln W_A+\ln W_B.
-$$
+## Recursive Replacement and Realization
 
-**@eq-boltzmann** — Physical microcanonical entropy in the conventional normalization for a nonempty class.
+### 5 · A Boundary Defines a Count
 
-$$
-S_{\mathrm{phys}}=k_B\ln W.
-$$
+@eq-native-class · *Definition* · `eq-native-class`  
+A boundary specifies distinguishable joint realizations of the immediate peers and the classes into which they fall.
 
-### Chapter 3 — The Observational Inversion
+@eq-native-count · *Definition* · `eq-native-count`  
+Count a finite native fiber once per member. Its logarithm needs a nonempty class.
 
-**@eq-extension** — Complete counts when each member of a given local class admits the same number of extensions.
+@eq-identification · *Definition* · `eq-identification`  
+The first map identifies duplicate presentations and must cover the native domain for complete counting.
 
-$$
-\Theta(a)=W(a)e(a),\qquad \Theta(b)=W(b)e(b).
-$$
+@eq-compat-native · *Theorem* · `eq-compat-native`  
+For an exhaustive collection the set of images counts each native member exactly once.
 
-**@eq-reservoir** — Exact with additive energy and all compatible pairs admitted and distinguished.
+### 6 · What Counts as One Replacement?
 
-$$
-W_{\mathrm{total}}(i)=g_i W_R(E-E_i).
-$$
+@eq-causal-carry · *Definition* · `eq-causal-carry`  
+The upper occurrence specifies permitted families. Carry reads a completed member under that specification.
 
-**@eq-canonical** — Canonical weights from equal joint weighting and the first-order large-reservoir approximation.
+@eq-successor-sum · *Theorem* · `eq-successor-sum`  
+Count all distinct ordered pairs before making any new native identification.
 
-$$
-p_i=\frac{g_i e^{-E_i/(k_BT)}}{\sum_j g_j e^{-E_j/(k_BT)}}.
-$$
+### 7 · What Must a Reading Preserve?
 
-### Chapter 4 — Possibility Before Probability
+@eq-compat-join · *Definition* · `eq-compat-join`  
+Match two projections of a relation on the same intermediate label.
 
-**@eq-normalization** — Equal weight per member of a finite nonempty domain partitioned into classes.
+@eq-compat-rectangular · *Theorem* · `eq-compat-rectangular`  
+This join is exact precisely when each middle fiber contains every pairing of its margins.
 
-$$
-q(i)=\frac{W(i)}{\sum_j W(j)}.
-$$
+@eq-fiber-condition · *Theorem* · `eq-fiber-condition`  
+On attainable readings a deterministic answer exists precisely when the required response is constant within each fiber.
 
-**@eq-joint-normalization** — Equal weight per compatible pair with constant extension count within each local class.
+@eq-compat-profile · *Definition* · `eq-compat-profile`  
+All cases face the same tests. The number of distinct response profiles is the least sufficient label count.
 
-$$
-q_{\mathrm{joint}}(i)=\frac{\Theta(i)}{\sum_j\Theta(j)}
-=\frac{W(i)e(i)}{\sum_j W(j)e(j)}.
-$$
+### 8 · The Landscape of Possibility
 
-**@eq-log-ratio** — Exact for positive counts in the specified product comparison.
+@eq-binomial-gradient · *Theorem* · `eq-binomial-gradient`  
+All binary assignments of distinguishable positions are admitted. Both adjacent classes are nonempty.
 
-$$
-L_{ba}=\ln\frac{\Theta(b)}{\Theta(a)}
-=\ln\frac{W(b)}{W(a)}+\ln\frac{e(b)}{e(a)}.
-$$
+@eq-eight-coins · *Construction* · `eq-eight-coins`  
+Fix the eight-place total and pair each local assignment with every complementary assignment giving that total.
 
-## Part 2 — The Mathematical Foundations
+@eq-vandermonde · *Theorem* · `eq-vandermonde`  
+Local head counts partition the joint class without omission or repetition.
 
-### Chapter 5 — A Boundary Defines a Count
+@eq-possibility-difference · *Definition* · `eq-possibility-difference`  
+Compare two positive mean completion counts relative to their own native sizes.
 
-**@eq-native-class** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-native-class`.
+@eq-complete-support · *Theorem* · `eq-complete-support`  
+For positive counts, native and extension log differences add to the complete log ratio.
 
-$$
-\pi_n:\mathfrak M_n\longrightarrow\mathcal M_n.
-$$
+### 9 · Occurrence, Occupancy and Retention
 
-**@eq-native-count** — Definition. Identifier: `eq-native-count`.
+@eq-occ-occup · *Definition* · `eq-occ-occup`  
+Positive occurrence and structural occupancy counts have distinct logarithmic coordinates.
 
-$$
-W_{n,i}=|\pi_n^{-1}(i)|,\qquad S_{n,i}=\ln W_{n,i}.
-$$
+@eq-realization-coordinates · *Definition* · `eq-realization-coordinates`  
+Compare positive counts in the direction from the source class to the target class.
 
-**@eq-identification** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-identification`.
+@eq-proportional-realization · *Postulate* · `eq-proportional-realization`  
+P1 uses a fixed realization relation and a sufficiently resolved occurrence domain.
 
-$$
-D_B\overset{\rho_B}{\longrightarrow}\mathfrak M_B
-\overset{\pi_B}{\longrightarrow}\mathcal M_B.
-$$
+@eq-oriented-lambda · *Definition* · `eq-oriented-lambda`  
+Reversing an oriented comparison at the same boundary reverses the signed interval.
 
-**@eq-occ-occup** — Definition; positive counts. Identifier: `eq-occ-occup`.
+@eq-retention-asymmetry · *Definition* · `eq-retention-asymmetry`  
+At the local boundary only the productive component of enclosing constraint enters retention.
 
-$$
-\tau_{n,i}=\ln\nu_{n,i},\qquad G_{n,i}=\ln c_{n,i}.
-$$
+@eq-occupancy-postulate · *Postulate* · `eq-occupancy-postulate`  
+P2 assigns the occupancy log ratio to the realized occurrence comparison adjusted by local asymmetry.
 
-**@eq-oriented-lambda** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-oriented-lambda`.
+@eq-occupancy-support · *Approximation* · `eq-occupancy-support`  
+P1 and P2 give this result for positive counts. Any occurrence log error is carried into the occupancy prediction.
 
-$$
-\lambda_{n,k\to i}=-\lambda_{n,i\to k}.
-$$
+### 10 · The Thermodynamic Turbine
 
-### Chapter 6 — The Landscape of Possibility
+@eq-native-closure · *Theorem* · `eq-native-closure`  
+A single native log multiplicity assigned to each visited class telescopes around a complete return.
 
-**@eq-binomial-gradient** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-binomial-gradient`.
+@eq-cycle-possibility · *Construction* · `eq-cycle-possibility`  
+The outward and return legs use selected totals of four and two. Their joint admission is assumed.
 
-$$
-\Delta S_{i\to i+1}=\ln\frac{N-i}{i+1}.
-$$
+@eq-cycle-asymmetry · *Construction* · `eq-cycle-asymmetry`  
+The two branch constraints are productive and the intervals have opposite unit signs.
 
-**@eq-eight-coins** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-eight-coins`.
+@eq-finite-efficiency · *Postulate* · `eq-finite-efficiency`  
+P3 identifies the finite product with directional efficiency for a completed asymmetric binary comparison.
 
-$$
-\Theta_{n+1\mid n,i}^{(J)}=\binom4i\binom4{J-i}.
-$$
+@eq-finite-loss · *Theorem* · `eq-finite-loss`  
+Taking the negative logarithm of the P3 product for positive finite counts gives a positive loss.
 
-**@eq-vandermonde** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-vandermonde`.
+### 11 · The R²D Law
 
-$$
-\sum_i\binom4i\binom4{J-i}=\binom8J.
-$$
+@eq-closure-extent · *Definition* · `eq-closure-extent`  
+Count completions of one peer and the corresponding enclosing transition in one comparison domain. Form the ratio only for a positive denominator.
 
-**@eq-possibility-difference** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-possibility-difference`.
+@eq-r2d-law · *Postulate* · `eq-r2d-law`  
+P4 equates weighted local asymmetry with total enclosing constraint times enclosing interval and enclosing completions.
 
-$$
-\Delta P_{i\to k}=\ln\frac{\Theta_k/W_k}{\Theta_i/W_i}.
-$$
+@eq-peer-invariance · *Theorem* · `eq-peer-invariance`  
+Equivalent representatives in the same domain and enclosing comparison have the same weighted reading by P4.
 
-**@eq-complete-support** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-complete-support`.
+### 12 · The Second Law and Renewal
 
-$$
-\Delta S+\Delta P=\ln\frac{\Theta_k}{\Theta_i}.
-$$
+@eq-log-loss · *Definition* · `eq-log-loss`  
+The high and low completed-leg counts are positive and oriented in decreasing order.
 
-### Chapter 7 — Constraint and Direction
+@eq-background-coordinate · *Definition* · `eq-background-coordinate`  
+Both counts refer to the background before and after the same realized comparison.
 
-**@eq-realization-coordinates** — Definition; positive counts. Identifier: `eq-realization-coordinates`.
+@eq-second-law-r2d · *Postulate* · `eq-second-law-r2d`  
+P5 identifies the enclosing background increment with oriented completed-leg loss. P6 supplies the terminal orientation separately.
 
-$$
-\Delta\tau=\ln\frac{\nu_{n,k}}{\nu_{n,i}},\qquad
-\Delta G=\ln\frac{c_{n,k}}{c_{n,i}}.
-$$
+## Geometry, Clocks and Physical Readings
 
-**@eq-proportional-realization** — Postulate 1; proportional regime. Identifier: `eq-proportional-realization`.
+### 13 · The Organizing Background
 
-$$
-\Delta\tau\approx\Delta S.
-$$
+@eq-bath-slope · *Physical law* · `eq-bath-slope`  
+The equilibrium entropy derivative at fixed volume and amount of substance defines inverse absolute temperature.
 
-**@eq-retention-asymmetry** — Definition; declared enclosing constraint. Identifier: `eq-retention-asymmetry`.
+### 14 · Agreement, Area and Angle
 
-$$
-\Delta R=C_{n+1}\lambda_{n,i\to k},\qquad
-\Delta A=\Delta P-\Delta R.
-$$
+@eq-agreement-area · *Construction* · `eq-agreement-area`  
+For 2m independent binary roles per copy, use the central height as one and a spacing of $1/\sqrt m$ on each of two freely paired copies.
 
-**@eq-occupancy-postulate** — Postulate 2. Identifier: `eq-occupancy-postulate`.
+@eq-agreement-bracket · *Theorem* · `eq-agreement-bracket`  
+Positive integer m gives nested bounds on the area limit with the stated imbalance spacing.
 
-$$
-\Delta G=\Delta\tau+\Delta A.
-$$
+@eq-agreement-angle · *Definition* · `eq-agreement-angle`  
+Ordered pairs with replacement give label agreement and a normalized angle for nonempty contributions.
 
-**@eq-occupancy-support** — Conditional consequence of Postulates 1–2. Identifier: `eq-occupancy-support`.
+@eq-simultaneous-angle · *Theorem* · `eq-simultaneous-angle`  
+The least angle of n contributions is maximal at disjoint readable supports with equal internal agreements.
 
-$$
-\Delta G\approx \ln\frac{\Theta_k}{\Theta_i}-\Delta R,
-\qquad
-\frac{c_{n,k}}{c_{n,i}}\approx\frac{\Theta_k}{\Theta_i}e^{-\Delta R}.
-$$
+@eq-cyclic-angle · *Theorem* · `eq-cyclic-angle`  
+Cyclic permutations of three nonnegative counts of positive sum give an exact ratio of cross to internal agreements.
 
-### Chapter 8 — The Thermodynamic Turbine
+### 15 · Correspondence, Dimension and Depth
 
-**@eq-native-closure** — Exact count identity for a fixed native return. Identifier: `eq-native-closure`.
+@eq-correspondence-minimum · *Theorem* · `eq-correspondence-minimum`  
+A binary catalogue retaining a correspondence variation at fixed margins has at least four distinct joint answers.
 
-$$
-\Delta S_{\mathcal C}=\ln\frac{W_k}{W_i}+\ln\frac{W_i}{W_k}=0.
-$$
+@eq-correspondence-contrasts · *Definition* · `eq-correspondence-contrasts`  
+Row, column and agreement contrasts resolve the complete two-by-two record at fixed total.
 
-**@eq-cycle-possibility** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-cycle-possibility`.
+@eq-correspondence-depth · *Calibration* · `eq-correspondence-depth`  
+Parallel pinhole cameras with known baseline and focal length give depth from matched image marks at positive disparity.
 
-$$
-\Delta P_{\mathcal C}=\ln(3/2)+\ln4=\ln6.
-$$
+@eq-disparity-moment · *Theorem* · `eq-disparity-moment`  
+Endpoint images and one interior image determine the second disparity moment under linear interpolation with complete visibility.
 
-**@eq-cycle-asymmetry** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-cycle-asymmetry`.
+### 16 · What Makes a Return a Clock?
 
-$$
-\Delta A_{\mathcal C}=\ln6-(C_f-C_r).
-$$
+@eq-clock-conversion · *Calibration* · `eq-clock-conversion`  
+Matched positive counts compare representative return values when one conversion holds over all matched passages.
 
-**@eq-finite-efficiency** — Postulate 3 identifies the finite product with realized efficiency. Identifier: `eq-finite-efficiency`.
+@eq-temporal-calibration · *Calibration* · `eq-temporal-calibration`  
+Equal calibrated reference intervals convert a tally of completed beats to an elapsed time.
 
-$$
-\eta=\epsilon_f\epsilon_r=\frac{N_iN_k}{(N_i+1)(N_k+1)}.
-$$
+@eq-reference-frequency · *Calibration* · `eq-reference-frequency`  
+Two counts on a common passage and a positive reference tally yield mean frequency in the assigned clock units.
 
-**@eq-finite-loss** — Conditional consequence of Postulate 3. Identifier: `eq-finite-loss`.
+@eq-elapsed-paired · *Theorem* · `eq-elapsed-paired`  
+For positive segment increments, the endpoint measure bounds the sum of the paired durations with equality at constant ratio.
 
-$$
-L=\ln(1+1/N_i)+\ln(1+1/N_k)>0.
-$$
+### 17 · Space, Time and Direction
 
-### Chapter 9 — Recursive Replacement
+@eq-report-agreement · *Theorem* · `eq-report-agreement`  
+Equal cell weights on four answers transform the signed agreement into a common term and a contrast dot product.
 
-**@eq-causal-carry** — Canonical causal premise and complementary reclassification. Identifier: `eq-causal-carry`.
+@eq-report-interval · *Theorem* · `eq-report-interval`  
+In a reversal-closed catalogue with nonnegative common count, agreement with the reversed partner characterizes the largest jointly oriented family.
 
-$$
-\chi_{n+1}^{(r)}\Longrightarrow(\mathcal C_{n,a})_{a\in I_n},
-\qquad
-\mathcal C_{n,a}\overset{\kappa_n}{\mapsto}\chi_{n+1}^{(r)}.
-$$
+@eq-spatial-calibration · *Calibration* · `eq-spatial-calibration`  
+A specified oriented distinction acquires length in a linear representation using a stable background interval.
 
-**@eq-fiber-condition** — Exact factorization criterion. Identifier: `eq-fiber-condition`.
+### 18 · Motion and Velocity
 
-$$
-q(d)=q(d')\implies F(d)=F(d').
-$$
+@eq-motion-sign · *Definition* · `eq-motion-sign`  
+Exchanging the order of two comparable readings reverses the sign of their difference.
 
-### Chapter 10 — The R²D Law
+@eq-even-odd · *Definition* · `eq-even-odd`  
+The sum and difference of untied directional counts behave oppositely under reversal.
 
-**@eq-closure-extent** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-closure-extent`.
+@eq-motion-rank · *Definition* · `eq-motion-rank`  
+The normalized directional excess requires at least one untied comparison and contains no spacing calibration.
 
-$$
-\tau_{n,a,\mathcal C}=\sum_{j\in\mathcal C_{n,a}}|\Delta\tau_{n,a,j}|>0.
-$$
+@eq-spatial-recurrence · *Calibration* · `eq-spatial-recurrence`  
+Matched endpoints, uniform mark spacing and positive beat count give the mean signed velocity over a passage.
 
-**@eq-r2d-law** — Postulate 4; representative peer and nonzero denominators. Identifier: `eq-r2d-law`.
+@eq-velocity-read · *Calibration* · `eq-velocity-read`  
+The physical scale of a dimensionless velocity is the product of a reference length and a reference frequency.
 
-$$
-\boxed{\frac{\Delta A_{n,a,\mathcal C}}{\tau_{n,a,\mathcal C}}
-=\frac{C_{n+1}\lambda_{n+1}}{|\Delta\tau_{n+1}|}.}
-$$
+### 19 · Energy, Force and Mass
 
-**@eq-peer-invariance** — Conditional consequence of Postulate 4. Identifier: `eq-peer-invariance`.
+@eq-gibbs-mapping · *Calibration* · `eq-gibbs-mapping`  
+For positive counts in a Gibbs comparison, use the isothermal free-energy change per event before the separate load.
 
-$$
-\frac{\Delta A_{n,a,\mathcal C}}{\tau_{n,a,\mathcal C}}
-=\frac{\Delta A_{n,b,\mathcal C}}{\tau_{n,b,\mathcal C}}.
-$$
+@eq-retained-occupancy-physical · *Approximation* · `eq-retained-occupancy-physical`  
+Proportional occurrence and biased occupancy give the ratio when productive work has yet to be included in the chemical calibration.
 
-### Chapter 11 — The Second Law of Recursive Counting
+@eq-enclosing-force · *Calibration* · `eq-enclosing-force`  
+Complete reversible retention at constant load compares available energy and the positive effective displacement of the same event.
 
-**@eq-log-loss** — Definition and oriented inequality. Identifier: `eq-log-loss`.
+@eq-switch-force · *Construction* · `eq-switch-force`  
+The ideal binomial binding model uses a shared displacement d/N, given activities and $0\leq k<N$.
 
-$$
-L_{\nu,n,a,\mathcal C}=\ln\frac{\nu_f}{\nu_r}\geq0,
-\qquad \Delta\tau_{n,a,\mathcal C}=-L_{\nu,n,a,\mathcal C}.
-$$
+@eq-energy-momentum · *Physical law* · `eq-energy-momentum`  
+Relativistic energy and momentum refer to a single observer and the same complete system.
 
-**@eq-background-coordinate** — Definition; positive background counts. Identifier: `eq-background-coordinate`.
+### 20 · The Two Horizons and Physical Projection
 
-$$
-\delta_{\mathcal C}\Phi_{n+1}=\ln\frac{b_{n+1}^{+}}{b_{n+1}^{-}}.
-$$
+@eq-projection-test · *Theorem* · `eq-projection-test`  
+A response is readable precisely when constant on each class of histories having the same complete observational record.
 
-**@eq-second-law-r2d** — Postulate 5; oriented efficiency and logarithmic background increment. Identifier: `eq-second-law-r2d`.
+@eq-unify-owner · *Construction* · `eq-unify-owner`  
+One binary mark and six companions share exactly three occupied places.
 
-$$
-\boxed{\delta_{\mathcal C}\Phi_{n+1}=L_{\nu,n,a,\mathcal C}=-\Delta\tau_{n,a,\mathcal C}\geq0.}
-$$
+@eq-unify-35 · *Theorem* · `eq-unify-35`  
+The distinguished mark partitions the 35 admissible seven-place assignments into classes of size 20 and 15.
 
-## Part 3 — From Counting to Physics
+## Thermodynamics and Life
 
-### Chapter 12 — The Organizing Background
+### 21 · Statistical Mechanics
 
-**@eq-bath-slope** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-bath-slope`.
+@eq-stat-count-ratio · *Theorem* · `eq-stat-count-ratio`  
+For positive local and complete counts, the logarithms of local count and mean extension add to the log complete count.
 
-$$
-\frac{\partial S_{\mathrm{bath}}^{\mathrm{th}}}{\partial E_{\mathrm{bath}}}=\frac{1}{T}.
-$$
+@eq-stat-reservoir · *Approximation* · `eq-stat-reservoir`  
+At fixed volume and composition, retain the first-order thermal slope over a narrow range of energy exchange.
 
-### Chapter 13 — Space and Time
+@eq-stat-boltzmann · *Calibration* · `eq-stat-boltzmann`  
+The given weights normalize exactly. Their use for a finite reservoir assumes equal joint weighting and the large-bath approximation.
 
-**@eq-spatial-calibration** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-spatial-calibration`.
+@eq-stat-exclusive · *Theorem* · `eq-stat-exclusive`  
+For an exclusive mode, the two weights are one and q with q positive.
 
-$$
-x=L_\Phi\ell.
-$$
+@eq-stat-repeatable · *Theorem* · `eq-stat-repeatable`  
+The mean follows by summing geometric weights over all nonnegative occupation numbers for q strictly between zero and one.
 
-**@eq-temporal-calibration** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-temporal-calibration`.
+### 22 · Chemical Thermodynamics
 
-$$
-\Delta t=t_\Phi N^\Phi.
-$$
+@eq-chem-mixing · *Theorem* · `eq-chem-mixing`  
+Count all assignments to distinguishable positions once, identifying permutations within species.
 
-**@eq-reference-frequency** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-reference-frequency`.
+@eq-chem-finite-ratio · *Theorem* · `eq-chem-finite-ratio`  
+One isomerization at fixed inventory gives the exact neighboring multiplicity ratio when X is present.
 
-$$
-f_B=\frac{N_B}{N^\Phi}f_\Phi,\qquad f_\Phi=1/t_\Phi.
-$$
+@eq-chem-gibbs · *Physical law* · `eq-chem-gibbs`  
+Use molar chemical potentials at fixed temperature and pressure, positive product coefficients and dimensionless activities relative to stated standards.
 
-**@eq-spatial-recurrence** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-spatial-recurrence`.
+@eq-chem-support · *Calibration* · `eq-chem-support`  
+Use the combined entropy change at fixed temperature and pressure with only pressure–volume work. The differential molar expression approximates one event.
 
-$$
-\frac{\Delta x}{\Delta t}=L_\Phi f_\Phi\frac{\Delta\ell}{N^\Phi}.
-$$
+@eq-chem-retained · *Approximation* · `eq-chem-retained`  
+Use proportional occurrence and the occupancy postulate with the separately calibrated productive retention difference.
 
-### Chapter 14 — Motion and Velocity
+### 23 · The Form of Muscle
 
-**@eq-motion-sign** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-motion-sign`.
+@eq-muscle-binding · *Calibration* · `eq-muscle-binding`  
+Balance favorable binding, the adjacent binary log count and work against the common receiver with displacement d divided by N per switch.
 
-$$
-s_{ab}=\operatorname{sgn}(d_{ab}),\qquad s_{ba}=-s_{ab}.
-$$
+@eq-muscle-population · *Definition* · `eq-muscle-population`  
+The log odds take the attached class in the numerator for an interior fraction x.
 
-**@eq-motion-rank** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-motion-rank`.
+@eq-muscle-asymmetry · *Approximation* · `eq-muscle-asymmetry`  
+In the equilibrated binary interior at large count, binding favors attachment and opposing force retains availability.
 
-$$
-w=\frac{N_+-N_-}{N_++N_-},\qquad -1\leq w\leq1.
-$$
+@eq-muscle-logistic · *Theorem* · `eq-muscle-logistic`  
+Inverting the two-class log odds gives the attached fraction without assigning a mechanism.
 
-**@eq-velocity-read** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-velocity-read`.
+@eq-muscle-compensation · *Open test* · `eq-muscle-compensation`  
+At fixed occupancy, reference interval, participating count, temperature and other activities, release of one phosphate gives a negative force response to increased phosphate activity.
 
-$$
-v=v_\Phi u,\qquad v_\Phi=L_\Phi f_\Phi.
-$$
+@eq-muscle-hill · *Calibration* · `eq-muscle-hill`  
+Use the same interval for working returns and shortening. Shortening heat is measured separately from maintenance heat.
 
-### Chapter 15 — Energy, Force, and Mass
+@eq-muscle-difference · *Definition* · `eq-muscle-difference`  
+Count ordered pairs from two product-weighted copies of a normalized histogram, extending class weights by zero.
 
-**@eq-gibbs-mapping** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-gibbs-mapping`.
+@eq-muscle-area · *Open test* · `eq-muscle-area`  
+Under matched Hill recurrence, weight intervals and returns separately by the same class profile. Addendum 213, Theorem 213.5, verifies the conditional identity.
 
-$$
-\ln\frac{\Theta_k}{\Theta_i}=-\frac{\Delta G_{\mathrm{th}}}{k_BT}.
-$$
+@eq-muscle-balanced · *Theorem* · `eq-muscle-balanced`  
+Equal weights on all binary assignments turn the difference bins into the doubled binomial profile by complementation.
 
-**@eq-retained-occupancy-physical** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-retained-occupancy-physical`.
+@eq-muscle-pi · *Open test* · `eq-muscle-pi`  
+The balanced count limit predicts a heat ratio only for independently sized ensembles satisfying the interval and recurrence assignments.
 
-$$
-\frac{c_k}{c_i}\approx\exp\left[-\frac{\Delta G_{\mathrm{th}}+\Delta W_{\mathrm{ret}}}{k_BT}\right].
-$$
+@eq-muscle-match · *Theorem* · `eq-muscle-match`  
+The response difference is bounded by two absolute tolerances plus the maximal change allowed by the input mismatch and the sensitivity bound.
 
-**@eq-enclosing-force** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-enclosing-force`.
+### 24 · Protein Folding
 
-$$
-F_{\mathrm{stall}}=g/d.
-$$
+@eq-fold-count · *Theorem* · `eq-fold-count`  
+The folded and unfolded native multiplicities and their mean extension counts must all be positive.
 
-**@eq-energy-momentum** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-energy-momentum`.
+@eq-fold-thermal · *Calibration* · `eq-fold-thermal`  
+Use two equilibrium classes with free energies per system including internal and environmental weighting once.
 
-$$
-E^2=c^2|\mathbf p|^2+m^2c^4.
-$$
+### 25 · Biological Function
 
-### Chapter 16 — Symmetric Recurrence
+@eq-function-electrochemical · *Physical law* · `eq-function-electrochemical`  
+For transfer from 1 to 2, take a common thermal and chemical reference and one electrical potential difference.
 
-**@eq-even-odd** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-even-odd`.
+@eq-function-pump · *Construction* · `eq-function-pump`  
+The ideal cycle restores the transporter, moves n ions and hydrolyzes one ATP, with no other coupled exchanges.
 
-$$
-N_{\mathrm{even}}=N_++N_-,\qquad N_{\mathrm{odd}}=N_+-N_-
-$$
+@eq-function-pv · *Calibration* · `eq-function-pv`  
+Positive compression work is delivered to the fluid. Constant filling and ejection pressures give the rectangular loop value.
 
-### Chapter 17 — The Two Horizons
+### 26 · Life and Evolution
 
-**@eq-paired-mass** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-paired-mass`.
+@eq-life-entropy · *Physical law* · `eq-life-entropy`  
+For an open system the transfer term is signed inward and internal entropy production is nonnegative.
 
-$$
-M^2c^4=E^2-c^2p^2=4h^2f_+f_-.
-$$
+@eq-life-renewal · *Theorem* · `eq-life-renewal`  
+A single positive scaling must work throughout the domain of viable states with positive infimum.
 
-### Chapter 18 — Physical Projection
+@eq-life-selection · *Construction* · `eq-life-selection`  
+The discrete generation update uses faithful transmission, differential reproductive weights and positive total contribution.
 
-**@eq-projection-test** — Exact readability criterion. Identifier: `eq-projection-test`.
+@eq-life-selection-odds · *Theorem* · `eq-life-selection-odds`  
+For positive frequencies and reproductive weights the common normalization cancels in the odds.
 
-$$
-q(h)=q(h')\ \Longrightarrow\ F(h)=F(h').
-$$
+## Mechanics and Continuous Descriptions
 
-## Part 4 — Thermodynamics and the Life Sciences
+### 27 · Motion Before the Moving Object
 
-### Chapter 19 — Statistical Mechanics
+@eq-mech-relative · *Definition* · `eq-mech-relative`  
+Use displacements over the same pair of events with a common positive direction and ruler.
 
-**@eq-stat-count-ratio** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-stat-count-ratio`.
+@eq-mech-calibration · *Calibration* · `eq-mech-calibration`  
+Mean relative velocity uses a common Newtonian interval with positive tick count and calibrated ruler and clock.
 
-$$
-\Delta S+\Delta P=\ln\frac{\Theta_j}{\Theta_i}.
-$$
+@eq-mech-momentum · *Physical law* · `eq-mech-momentum`  
+The momentum of a fixed Newtonian mass uses velocity relative to one specified inertial frame.
 
-**@eq-stat-reservoir** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-stat-reservoir`.
+@eq-mech-additive · *Theorem* · `eq-mech-additive`  
+The signed sum is additive over disjoint parts of one record. Conservation further requires reciprocal transfers and zero net external impulse.
 
-$$
-\ln\Omega_R(E_{\mathrm{tot}}-E_i)\simeq\ln\Omega_R(E_{\mathrm{tot}})-\frac{E_i}{k_BT}.
-$$
+@eq-mech-impulse · *Physical law* · `eq-mech-impulse`  
+Integrate the net force in one calibrated inertial frame over the specified interval.
 
-**@eq-stat-boltzmann** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-stat-boltzmann`.
+@eq-mech-work · *Theorem* · `eq-mech-work`  
+At constant mass with differentiable motion the momentum equation gives the power delivered to translation.
 
-$$
-p_i=\frac{W_i e^{-\beta E_i}}{\sum_j W_j e^{-\beta E_j}},\qquad \beta=(k_BT)^{-1}.
-$$
+### 28 · What Sustains Oscillation?
 
-**@eq-stat-exclusive** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-stat-exclusive`.
+@eq-osc-fine-count · *Theorem* · `eq-osc-fine-count`  
+Separate active sites by at least one inactive site on an ordered line and admit b independent choices per active site.
 
-$$
-Z_{\mathrm{ex}}=1+q,\qquad \langle m\rangle_{\mathrm{ex}}=\frac{q}{1+q}.
-$$
+@eq-osc-ladder · *Theorem* · `eq-osc-ladder`  
+Constant log spacing is equivalent to a constant ratio in a sequence of positive counts.
 
-**@eq-stat-repeatable** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-stat-repeatable`.
+@eq-osc-occupancy-ladder · *Theorem* · `eq-osc-occupancy-ladder`  
+Aggregating all admissible patterns adds a placement term to the log index count.
 
-$$
-Z_{\mathrm{rep}}=\sum_{m=0}^{\infty}q^m=\frac{1}{1-q},\qquad
-\langle m\rangle_{\mathrm{rep}}=q\frac{d\ln Z_{\mathrm{rep}}}{dq}=\frac{q}{1-q}.
-$$
+@eq-osc-potential · *Approximation* · `eq-osc-potential`  
+Expand a smooth potential about a stationary point with strictly positive curvature.
 
-### Chapter 20 — Chemical Thermodynamics
+@eq-osc-frequency · *Physical law* · `eq-osc-frequency`  
+For small conservative relative oscillations use the measured stiffness and the reduced mass.
 
-**@eq-chem-gibbs** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-chem-gibbs`.
+@eq-osc-damping · *Construction* · `eq-osc-damping`  
+The comparison adds linear positive resistance and a specified force on the relative coordinate.
 
-$$
-\Delta_r G^{\mathrm{th}}=\sum_r s_r\mu_r=\Delta_rG^\circ+RT\ln Q,\qquad Q=\prod_r a_r^{s_r}.
-$$
+### 29 · Hamiltonian Mechanics
 
-**@eq-chem-mixing** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-chem-mixing`.
+@eq-ham-junction · *Construction* · `eq-ham-junction`  
+Both junctions read all three channels with opposite signs and a common positive direction.
 
-$$
-W=\frac{N!}{\prod_r N_r!}.
-$$
+@eq-ham-euler · *Theorem* · `eq-ham-euler`  
+The cellular completion must be a connected closed orientable surface.
 
-**@eq-chem-finite-ratio** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-chem-finite-ratio`.
+@eq-ham-attachment · *Construction* · `eq-ham-attachment`  
+Pair like sides of the octagon respecting the oriented boundary word.
 
-$$
-\frac{W'}{W}=\frac{N_X}{N_Y+1}.
-$$
+@eq-ham-intersection · *Theorem* · `eq-ham-intersection`  
+The chosen circuits cross once positively on each handle and miss circuits on the other handle.
 
-**@eq-chem-support** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-chem-support`.
+@eq-ham-symplectic · *Theorem* · `eq-ham-symplectic`  
+The matrix condition is necessary and sufficient to preserve every value of the specified bilinear pairing.
 
-$$
-\ln\frac{\Theta_j}{\Theta_i}=-\frac{G_j^{\mathrm{th}}-G_i^{\mathrm{th}}}{k_BT}.
-$$
+@eq-ham-form · *Construction* · `eq-ham-form`  
+Extend the alternating pairing over real coordinates in a canonical lattice basis. Uniform subdivisions on the torus give its volume measure.
 
-**@eq-chem-retained** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-chem-retained`.
+@eq-ham-equations · *Theorem* · `eq-ham-equations`  
+Choose calibrated canonical coordinates, a clock and a smooth generator whose differential pairs the Hamiltonian velocity with test displacements.
 
-$$
-\ln\frac{c_j}{c_i}\approx\ln\frac{\Theta_j}{\Theta_i}-\Delta R.
-$$
+### 30 · Fluid Mechanics
 
-### Chapter 21 — Muscle Contraction
+@eq-fluid-inventory · *Theorem* · `eq-fluid-inventory`  
+Signed transfers registered reciprocally at every interface conserve total inventory on a closed graph without sources or sinks.
 
-**@eq-muscle-population** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-muscle-population`.
+@eq-fluid-continuity · *Physical law* · `eq-fluid-continuity`  
+Assume conserved mass, mass-weighted transport and a differentiable common representation on all fixed control volumes.
 
-$$
-A_M=\ln\frac{[M_1]}{[M_2]}.
-$$
+@eq-fluid-flux · *Theorem* · `eq-fluid-flux`  
+The cross terms vanish on decomposing velocities about the mass-weighted mean.
 
-**@eq-muscle-asymmetry** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-muscle-asymmetry`.
+@eq-fluid-stress · *Physical law* · `eq-fluid-stress`  
+The stress law assumes a simple isotropic incompressible Newtonian fluid.
 
-$$
-A_M=P_M-R_M.
-$$
+@eq-fluid-momentum-balance · *Physical law* · `eq-fluid-momentum-balance`  
+Use common mass and momentum fields with advection, traction and the specified body force per unit mass.
 
-**@eq-muscle-logistic** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-muscle-logistic`.
+@eq-fluid-navier-stokes · *Theorem* · `eq-fluid-navier-stokes`  
+Insert the Newtonian stress into the momentum balance using constant density, constant viscosity and incompressibility.
 
-$$
-f_1=\frac{[M_1]}{[M_1]+[M_2]}=\frac{1}{1+e^{-A_M}}.
-$$
+@eq-fluid-pipe · *Theorem* · `eq-fluid-pipe`  
+Take steady fully developed axial flow in a straight cylindrical section with no slip, positive viscosity and no axial body force.
 
-**@eq-muscle-compensation** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-muscle-compensation`.
+### 31 · The Limits of a Continuum
 
-$$
-\frac{d_{\mathrm{eff}}}{k_BT}\Delta F=\Delta\ln a_{P_i}.
-$$
+@eq-limit-support · *Definition* · `eq-limit-support`  
+The support threshold belongs to the proposed material representation and the precision required for the joint reading.
 
-### Chapter 22 — Protein Folding
+@eq-limit-scales · *Construction* · `eq-limit-scales`  
+The leading forced inner flow has distinct radial and axial scales as the remaining dimensionless time tends to zero.
 
-**@eq-fold-count** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-fold-count`.
+@eq-limit-volume · *Theorem* · `eq-limit-volume`  
+Use a core region with two radial dimensions and one axial dimension at the stated scales.
 
-$$
-\ln\frac{\Theta_F}{\Theta_U}=\ln\frac{W_F}{W_U}+\ln\frac{K_F}{K_U}.
-$$
+@eq-limit-extensives · *Theorem* · `eq-limit-extensives`  
+At fixed positive density multiply the core volume by characteristic speed powers. These are magnitude scales before signed cancellation.
 
-**@eq-fold-thermal** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-fold-thermal`.
+@eq-limit-threshold · *Theorem* · `eq-limit-threshold`  
+With a fixed positive minimum, bounded support density and the given volume upper bound, the material requirement must fail throughout this interval in the scaling range.
 
-$$
-\frac{p_F}{p_U}=\exp\left(-\frac{\Delta G_{UF}^{\mathrm{th}}}{k_BT}\right),\qquad \Delta G_{UF}^{\mathrm{th}}=G_F^{\mathrm{th}}-G_U^{\mathrm{th}}.
-$$
+## Quantum Comparisons and Atomic Form
 
-### Chapter 23 — Biological Function
+### 32 · The Quantum Horizon
 
-**@eq-function-electrochemical** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-function-electrochemical`.
+@eq-quantum-fiber · *Theorem* · `eq-quantum-fiber`  
+A subordinate answer is recoverable exactly when all admissible preparations with the same complete surviving record agree on it.
 
-$$
-\Delta\widetilde\mu=RT\ln\frac{a_2}{a_1}+z\mathcal F(\psi_2-\psi_1),
-$$
+### 33 · Blackbody Radiation
 
-**@eq-function-pump** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-function-pump`.
+@eq-blackbody-geometric · *Theorem* · `eq-blackbody-geometric`  
+The repeatable sum and its mean converge for a constant positive weight ratio below one.
 
-$$
-\Delta G_{\mathrm{cyc}}^{\mathrm{th}}=\Delta G_{\mathrm{ATP}}^{\mathrm{th}}+n\Delta\widetilde\mu.
-$$
+@eq-blackbody-mode-energy · *Calibration* · `eq-blackbody-mode-energy`  
+Thermal equilibrium, zero chemical potential and an excitation increment of hf give the mean above the unexcited level.
 
-**@eq-function-pv** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-function-pv`.
+@eq-blackbody-planck · *Physical law* · `eq-blackbody-planck`  
+The frequency density uses the large-cavity mode count, two transverse channels and the thermal excitation energy.
 
-$$
-W_{\mathrm{stroke}}=-\oint p\,dV.
-$$
+@eq-blackbody-projection · *Theorem* · `eq-blackbody-projection`  
+For isotropic radiance the complete sphere contributes to density and the projected outward hemisphere contributes to flux.
 
-### Chapter 24 — Life and Evolution
+@eq-blackbody-integrated · *Theorem* · `eq-blackbody-integrated`  
+Integration over all positive frequencies at one temperature gives the total thermal density and the one-sided flux.
 
-**@eq-life-entropy** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-life-entropy`.
+### 34 · States and Measurement
 
-$$
-\frac{dS_{\mathrm{sys}}^{\mathrm{th}}}{dt}=\dot S_{\mathrm{e}}+\dot S_{\mathrm{i}},\qquad \dot S_{\mathrm{i}}\geq0.
-$$
+@eq-detector-occupancy · *Postulate* · `eq-detector-occupancy`  
+Postulate 2 applies to two positive detector occupancies at one specified preparation and fixed selection of trials.
 
-**@eq-life-selection** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-life-selection`.
+@eq-detector-binary · *Theorem* · `eq-detector-binary`  
+Equal occurrence counts reduce the two-state occupancy postulate to the stated fraction.
 
-$$
-x_i'=\frac{x_i w_i}{\sum_j x_jw_j}.
-$$
+@eq-quantum-update · *Physical law* · `eq-quantum-update`  
+The Lüders update assumes an ideal projective measurement and a selected result with positive probability.
 
-**@eq-life-selection-odds** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-life-selection-odds`.
+### 35 · Interference and Entanglement
 
-$$
-\ln\frac{x_b'}{x_a'}-\ln\frac{x_b}{x_a}=\ln\frac{w_b}{w_a}.
-$$
+@eq-recombination-deficit · *Theorem* · `eq-recombination-deficit`  
+For finite reports the excess completions and the missing pairs exactly balance the difference of the two totals.
 
-## Part 5 — Classical Mechanics
+@eq-interference-cross · *Theorem* · `eq-interference-cross`  
+The cross term follows for coherent complex contributions read by the squared magnitude of their sum.
 
-### Chapter 25 — Motion Before the Moving Object
+@eq-bell-factorization · *Definition* · `eq-bell-factorization`  
+Bell locality in this comparison factors the conditional outcomes, with setting independence of the underlying distribution specified separately.
 
-**@eq-mech-relative** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-mech-relative`.
+### 36 · Electromagnetism
 
-$$
-d_{ab}=\ell_a-\ell_b=-d_{ba}.
-$$
+@eq-em-native-possibility · *Construction* · `eq-em-native-possibility`  
+The five-region comparison has one exceptional region and four independent binary choices for a total of eighty arrangements.
 
-**@eq-mech-calibration** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-mech-calibration`.
+@eq-em-shift · *Construction* · `eq-em-shift`  
+The specified forward cyclic permutation equates the negative time difference with the backward spatial difference.
 
-$$
-v_{ab}=\frac{L_\Phi}{t_\Phi}\frac{d_{ab}}{\delta s}.
-$$
+@eq-em-positive-response · *Theorem* · `eq-em-positive-response`  
+Exactly two edges contribute to the squared response under the stipulated retained levels.
 
-**@eq-mech-additive** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-mech-additive`.
+@eq-em-calibration · *Calibration* · `eq-em-calibration`  
+The transverse potential, amplitude, cell length and comparison interval give the field components of the forward shift.
 
-$$
-Q(h_1\sqcup h_2)=Q(h_1)+Q(h_2).
-$$
+@eq-em-hopf · *Construction* · `eq-em-hopf`  
+On the normalized complex pair the displayed direction is invariant under common phase, with the continuous completion hypotheses in Theorem 204.4.
 
-**@eq-mech-momentum** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-mech-momentum`.
+### 37 · The Angular Form of an Orbital
 
-$$
-\mathbf p=m\mathbf v.
-$$
+@eq-angular-agreement · *Definition* · `eq-angular-agreement`  
+Agreement counts every ordered pair with replacement and is rescaled from three equal shares to complete agreement.
 
-**@eq-mech-impulse** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-mech-impulse`.
+@eq-angular-cubic · *Theorem* · `eq-angular-cubic`  
+For shares summing to one the two squares and three mixed products partition unity. Their crystal assignments require physical calibration.
 
-$$
-\Delta\mathbf p=\int_{t_1}^{t_2}\mathbf F\,dt.
-$$
+@eq-angular-cap · *Theorem* · `eq-angular-cap`  
+The axial p density relative to uniform cap area integrates to the stated excess over the cap fraction.
 
-**@eq-mech-work** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-mech-work`.
+@eq-angular-signed · *Construction* · `eq-angular-signed`  
+Two independent binary comparisons of equal order retain the difference of occupancies and the parity of the first count.
 
-$$
-\mathbf F\cdot\mathbf v=\frac{d}{dt}\left(\frac12 m|\mathbf v|^2\right).
-$$
+@eq-angular-weights · *Theorem* · `eq-angular-weights`  
+Pairing opposite signed differences with the factorial weights gives a unit sum at every share.
 
-### Chapter 26 — What Sustains Oscillation?
+### 38 · The Radial Form of an Orbital
 
-**@eq-osc-fine-count** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-osc-fine-count`.
+@eq-radial-length · *Definition* · `eq-radial-length`  
+For a nonzero amplitude with both integrals finite, the reciprocal mean uses radial probability in the volume measure.
 
-$$
-M(N,k)=b^k\binom{N-k+1}{k}.
-$$
+@eq-radial-weights · *Theorem* · `eq-radial-weights`  
+Separate weights, common directional totals and cancellation at the one-mark level determine the linear extension and removal weights.
 
-**@eq-osc-ladder** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-osc-ladder`.
+@eq-radial-recurrence · *Theorem* · `eq-radial-recurrence`  
+The incidence-weighted radial equation follows by separating angular order in the common neighboring comparison.
 
-$$
-S_{j+1}-S_j=\Delta\quad\Longleftrightarrow\quad W_{j+1}/W_j=e^\Delta.
-$$
+@eq-atomic-admission · *Definition* · `eq-atomic-admission`  
+The spatial labels of a positive integer shell cover its admitted angular orders and projections before spin.
 
-**@eq-osc-occupancy-ladder** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-osc-occupancy-ladder`.
+@eq-atomic-n-square · *Theorem* · `eq-atomic-n-square`  
+One radial expression per admitted angular order with its full set of orientations gives the square of the shell index.
 
-$$
-\ln M(N,k)=k\ln b+\ln\binom{N-k+1}{k}.
-$$
+@eq-radial-limit · *Theorem* · `eq-radial-limit`  
+At fixed shell and angular order the calibrated vanishing-spacing limit gives the associated Laguerre profile up to scale.
 
-**@eq-osc-potential** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-osc-potential`.
+@eq-atomic-energy · *Physical law* · `eq-atomic-energy`  
+The nonrelativistic one-electron Coulomb spectrum uses reduced mass and an independently calibrated coupling.
 
-$$
-U(x_0+\xi)=U(x_0)+\tfrac12 k_s\xi^2+O(\xi^3),\qquad k_s=U''(x_0)>0.
-$$
+### 39 · Spin, Joint Occupation and Exclusion
 
-**@eq-osc-frequency** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-osc-frequency`.
+@eq-spin-rotation · *Physical law* · `eq-spin-rotation`  
+This is the spin-half rotation representation for a unit axis with Pauli matrices.
 
-$$
-m\ddot\xi+k_s\xi=0,\qquad \omega_0=\sqrt{k_s/m}.
-$$
+@eq-mode-composition · *Construction* · `eq-mode-composition`  
+A common single-mode law and separate composition give the product dimension before further symmetry or energy selection.
 
-**@eq-osc-damping** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-osc-damping`.
+@eq-mode-returns · *Construction* · `eq-mode-returns`  
+The single-position transfer sums obey these identities on formal words. Their preservation on the admitted spaces is required.
 
-$$
-m\ddot\xi+\zeta\dot\xi+k_s\xi=F_d(t).
-$$
+@eq-mode-exchange · *Theorem* · `eq-mode-exchange`  
+Zero repeated-mode expressions and preservation of zero by summed single transfers imply the alternating exchange sign.
 
-### Chapter 27 — Hamiltonian Mechanics
+## Gravitation and Cosmology
 
-**@eq-ham-attachment** — Specified mathematical construction; see chapter for premises. Identifier: `eq-ham-attachment`.
+### 40 · The Gravitational Horizon
 
-$$
-a_1b_1a_1^{-1}b_1^{-1}a_2b_2a_2^{-1}b_2^{-1}.
-$$
+@eq-grav-atmosphere-balance · *Physical law* · `eq-grav-atmosphere-balance`  
+The layer balance assumes a hydrostatic, isothermal ideal gas of one molecular mass at constant gravitational acceleration.
 
-**@eq-ham-intersection** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-ham-intersection`.
+@eq-grav-atmosphere-ratio · *Theorem* · `eq-grav-atmosphere-ratio`  
+Integrating the pressure balance yields the density ratio with a common temperature and gravitational calibration.
 
-$$
-I(x,y)=x^{\mathsf T}\mathbb J_2y,\qquad
-\mathbb J_2=\begin{pmatrix}0&1&0&0\\-1&0&0&0\\0&0&0&1\\0&0&-1&0\end{pmatrix}.
-$$
+@eq-horizon-nonrecovery · *Theorem* · `eq-horizon-nonrecovery`  
+At fixed observer and positive local tallies, the recurrence ratio is unreadable exactly when equal complete records admit different ratios.
 
-**@eq-ham-symplectic** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-ham-symplectic`.
+@eq-horizon-counter · *Theorem* · `eq-horizon-counter`  
+A fixed nonzero area increment per occurrence accounting for the entire change restores the recurrence when the change and local tally are known.
 
-$$
-M^{\mathsf T}\mathbb J_2 M=\mathbb J_2.
-$$
+### 41 · Mass and Relativity
 
-**@eq-ham-junction** — Specified mathematical construction; see chapter for premises. Identifier: `eq-ham-junction`.
+@eq-grav-reciprocal-boost · *Construction* · `eq-grav-reciprocal-boost`  
+A reciprocal pair of positive factors describes the admitted collinear reference changes.
 
-$$
-D=\begin{pmatrix}1&1&1\\-1&-1&-1\end{pmatrix}.
-$$
+@eq-grav-paired-norm · *Calibration* · `eq-grav-paired-norm`  
+In the collinear relativistic comparison the two responses are energy plus and minus momentum times the propagation speed.
 
-**@eq-ham-euler** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-ham-euler`.
+@eq-grav-kinetic-energy · *Physical law* · `eq-grav-kinetic-energy`  
+Subtract the rest energy of the same massive system. The quadratic expansion assumes small speed relative to c.
 
-$$
-2-2g=V-E+F.
-$$
+@eq-grav-radiation-pair · *Calibration* · `eq-grav-radiation-pair`  
+One quantum in each of two opposed collinear modes supplies the additive energy and momentum in a single frame.
 
-**@eq-ham-form** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-ham-form`.
+@eq-paired-mass · *Theorem* · `eq-paired-mass`  
+The joint invariant follows by subtracting the squared directed contribution from the squared total energy of the opposed modes.
 
-$$
-\omega=\sum_{j=1}^{g}dx_j\wedge dy_j.
-$$
+### 42 · Gravity and Geometry
 
-**@eq-ham-equations** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-ham-equations`.
+@eq-shell-deficit · *Definition* · `eq-shell-deficit`  
+Each of three groups has 2m freely marked roles, and k is a signed excess from the central occupancy.
 
-$$
-\dot q_j=\frac{\partial H}{\partial p_j},\qquad
-\dot p_j=-\frac{\partial H}{\partial q_j}.
-$$
+@eq-shell-count · *Definition* · `eq-shell-count`  
+A native shell counts distinct triples reaching one deficit mark and falling short of the next.
 
-### Chapter 28 — Fluid Mechanics
+@eq-grav-areal-radius · *Calibration* · `eq-grav-areal-radius`  
+A common background length calibrates the scaled full shell limit and its spherical areal radius.
 
-**@eq-fluid-inventory** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-fluid-inventory`.
+@eq-grav-area-law · *Physical law* · `eq-grav-area-law`  
+The spherical exterior weak-field acceleration uses the calibrated mass and the area of the same shell.
 
-$$
-\Delta n=Dj,\qquad \mathbf 1^{\mathsf T}D=0.
-$$
+@eq-grav-tidal-newton · *Approximation* · `eq-grav-tidal-newton`  
+Taylor expansion in a smooth Newtonian potential gives the differential acceleration to first order in the separation.
 
-**@eq-fluid-continuity** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-fluid-continuity`.
+@eq-grav-geodesic-deviation · *Physical law* · `eq-grav-geodesic-deviation`  
+The separation of neighboring freely falling geodesics is compared with the stated curvature convention and proper time.
 
-$$
-\partial_t\rho+\nabla\cdot(\rho\mathbf u)=0.
-$$
+@eq-grav-einstein · *Physical law* · `eq-grav-einstein`  
+Source conservation fixes the trace coefficient in the specified metric ansatz, with the coupling calibrated in the weak field.
 
-**@eq-fluid-flux** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-fluid-flux`.
+### 43 · The Form of an Orbit
 
-$$
-\sum_a m_a\mathbf v_a\otimes\mathbf v_a
-=\left(\sum_a m_a\right)\mathbf u\otimes\mathbf u+\sum_a m_a\mathbf w_a\otimes\mathbf w_a.
-$$
+@eq-orbit-four · *Construction* · `eq-orbit-four`  
+Ordered agreements of 320 labels divided uniformly within four groups of clock marks give an effective fraction relative to 40 marks.
 
-**@eq-fluid-stress** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-fluid-stress`.
+@eq-orbit-comparisons · *Theorem* · `eq-orbit-comparisons`  
+For the marked ellipse, the same determinant yields the normalized focal angle and swept area per auxiliary phase.
 
-$$
-\boldsymbol\sigma=-p\mathbf I+2\mu\mathbf E,\qquad
-\mathbf E=\tfrac12(\nabla\mathbf u+\nabla\mathbf u^{\mathsf T}).
-$$
+@eq-orbit-agreement · *Theorem* · `eq-orbit-agreement`  
+Positive continuous clock density and independent copies yield the limiting normalized agreement on uniformly subdivided clock marks.
 
-**@eq-fluid-momentum-balance** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-fluid-momentum-balance`.
+@eq-orbit-kepler · *Physical law* · `eq-orbit-kepler`  
+The ideal ellipse and constant areal rate use the focus as origin and a common period.
 
-$$
-\partial_t(\rho\mathbf u)+\nabla\cdot(\rho\mathbf u\otimes\mathbf u)=\nabla\cdot\boldsymbol\sigma+\rho\mathbf f.
-$$
+@eq-orbit-acceleration · *Theorem* · `eq-orbit-acceleration`  
+The polar ellipse and its equal-area clock determine the radial acceleration with zero transverse component.
 
-**@eq-fluid-navier-stokes** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-fluid-navier-stokes`.
+@eq-orbit-frequency · *Theorem* · `eq-orbit-frequency`  
+A fixed Kepler parameter relates frequency to semimajor axis within the chosen family of bound orbits.
 
-$$
-\rho\left(\partial_t\mathbf u+(\mathbf u\cdot\nabla)\mathbf u\right)
-=-\nabla p+\mu\nabla^2\mathbf u+\rho\mathbf f,
-\qquad \nabla\cdot\mathbf u=0.
-$$
+### 44 · When the Moon Returns
 
-### Chapter 29 — The Limits of Continuum Mechanics
+@eq-lunar-form · *Theorem* · `eq-lunar-form`  
+Differentiation of the perigee and apogee distances separates enlargement from a change of eccentricity.
 
-**@eq-limit-support** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-limit-support`.
+@eq-tidal-margins · *Definition* · `eq-tidal-margins`  
+Three linear totals retain the margins of the normalized four-term tidal weights.
 
-$$
-N_*\ge N_{\min}.
-$$
+@eq-tidal-responses · *Calibration* · `eq-tidal-responses`  
+At fixed physical state the four selected tidal terms use common nonzero conversion coefficients and all other contributions are held fixed.
 
-**@eq-limit-scales** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-limit-scales`.
+@eq-tidal-dissipation · *Theorem* · `eq-tidal-dissipation`  
+At fixed margins the two orders exchange equal and opposite dissipated powers, so one independent subtotal identifies the exchange.
 
-$$
-\ell_r\asymp\tau^{1/2},\qquad \ell_z\asymp\tau^{1/2-h},\qquad 0<h<0.01.
-$$
+### 45 · Black Holes and the Quarter
 
-**@eq-limit-volume** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-limit-volume`.
+@eq-bh-projection · *Definition* · `eq-bh-projection`  
+Count each pair once if it admits a third reading through the stated deficit threshold, including equality.
 
-$$
-V_{\mathrm{core}}\asymp\ell_r^2\ell_z\asymp\tau^{3/2-h}.
-$$
+@eq-bh-quarter · *Theorem* · `eq-bh-quarter`  
+For marks scaling as a fixed positive multiple of $\sqrt m$, the lattice shell and the projected domain have limiting count ratio four.
 
-**@eq-limit-extensives** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-limit-extensives`.
+@eq-bh-receiver · *Theorem* · `eq-bh-receiver`  
+A common adjacent reference, complete joint coverage and identification by the retained assignments yield the limiting receiving logarithm.
 
-$$
-\begin{aligned}
-M_{\mathrm{core}}&\asymp\tau^{3/2-h},\\
-M_{\mathrm{core}}U_{\mathrm{core}}&\asymp\tau^{1-2h},\\
-M_{\mathrm{core}}U_{\mathrm{core}}^2&\asymp\tau^{1/2-3h}.
-\end{aligned}
-$$
+@eq-bh-entropy · *Calibration* · `eq-bh-entropy`  
+The Bekenstein–Hawking entropy uses Planck area, a thermodynamic entropy unit and an additive reference for the horizon assignment.
 
-**@eq-limit-threshold** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-limit-threshold`.
+@eq-bh-schwarzschild · *Physical law* · `eq-bh-schwarzschild`  
+A Schwarzschild horizon in semiclassical gravity has the stated area and Hawking temperature.
 
-$$
-\tau<\left(\frac{N_{\min}}{A n_{\max} V_0}\right)^{1/(3/2-h)}.
-$$
+@eq-bh-first-law · *Theorem* · `eq-bh-first-law`  
+Quasistatic mass variation in the uncharged nonrotating family gives the first-law differential.
 
-## Part 6 — Quantum Mechanics
+@eq-bh-frequency-area · *Theorem* · `eq-bh-frequency-area`  
+The product uses dimensionless entropy and the scale kBT/h of the same Schwarzschild solution.
 
-### Chapter 30 — The Quantum Horizon
+### 46 · Cosmology and the Capacity of an Area
 
-**@eq-quantum-fiber** — Exact readability criterion in specified domain. Identifier: `eq-quantum-fiber`.
+@eq-cosmo-renewal · *Construction* · `eq-cosmo-renewal`  
+Appending the previous binary mark and accepting a fresh choice renews all four labels with twice as many cases each.
 
-$$
-q_Q(h)=q_Q(h')\quad\Longrightarrow\quad F(h)=F(h').
-$$
+@eq-cosmo-area · *Calibration* · `eq-cosmo-area`  
+Use one comoving shell, an isotropic projection and the same physical ruler at both cuts.
 
-### Chapter 31 — Blackbody Radiation
+@eq-cosmo-scale · *Definition* · `eq-cosmo-scale`  
+The cosmic-time scale factor sets proper separation on a spatial slice at fixed radial comoving interval.
 
-**@eq-blackbody-geometric** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-blackbody-geometric`.
+@eq-cosmo-redshift · *Physical law* · `eq-cosmo-redshift`  
+Comoving emission and reception of the same wave in a homogeneous isotropic metric identify the frequency and scale ratios.
 
-$$
-Z=\sum_{m=0}^{\infty}q^m=\frac1{1-q},\qquad
-\bar m=q\frac{d\ln Z}{dq}=\frac{q}{1-q}.
-$$
+@eq-cosmo-background · *Calibration* · `eq-cosmo-background`  
+A background frequency inversely proportional to scale and a fixed local propagation speed give opposite logarithmic frequency and length rates.
 
-**@eq-blackbody-mode-energy** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-blackbody-mode-energy`.
+@eq-cosmo-friedmann · *Physical law* · `eq-cosmo-friedmann`  
+The Einstein metric comparison assumes homogeneity, isotropy and mass-equivalent density.
 
-$$
-\bar m_f=\frac{1}{e^{hf/(k_BT)}-1},\qquad
-\bar E_f=\frac{hf}{e^{hf/(k_BT)}-1}.
-$$
+### 47 · The Quantum–Gravitational Relation
 
-**@eq-blackbody-planck** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-blackbody-planck`.
+@eq-unify-common-read · *Theorem* · `eq-unify-common-read`  
+A quantity can be recovered separately by every receiver exactly when it is constant on each receiver’s classes.
 
-$$
-u_f(T)=\frac{8\pi h f^3}{c^3}\frac1{e^{hf/(k_BT)}-1}.
-$$
+@eq-unify-retention · *Approximation* · `eq-unify-retention`  
+The original count ratio with separate retention reproduces the enlarged comparison under the specified realization assumptions.
 
-**@eq-blackbody-integrated** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-blackbody-integrated`.
+@eq-grav-mean-identification · *Theorem* · `eq-grav-mean-identification`  
+With equal branching and complete receiving coverage, the mean number of source pairs per identity determines the multiplicity multiplier.
 
-$$
-u(T)=\frac{8\pi^5 k_B^4}{15h^3c^3}T^4.
-$$
+@eq-grav-area-recurrence · *Theorem* · `eq-grav-area-recurrence`  
+At fixed branching and positive tallies, the calibrated area change preserves a product when the replacements exhaust the multiplicity change.
 
-### Chapter 32 — Quantum States and Measurement
+## Knowledge and Scientific Comparison
 
-**@eq-detector-occupancy** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-detector-occupancy`.
+### 48 · What Computation Preserves
 
-$$
-\ln\frac{c_1}{c_0}=\Delta\tau_D+\Delta A_{D\mid q}.
-$$
+@eq-computation-bits · *Theorem* · `eq-computation-bits`  
+For K distinct response profiles fixed-length binary labels need the ceiling of the base-two logarithm when arbitrary encoding and decoding are allowed.
 
-**@eq-detector-binary** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-detector-binary`.
+@eq-computation-recurrence · *Theorem* · `eq-computation-recurrence`  
+All counters advance together from a common zero and the earlier residue record is attainable.
 
-$$
-p(D_1\mid q)\approx\frac{1}{1+e^{-a}}.
-$$
+### 49 · Decision and Control
 
-**@eq-quantum-update** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-quantum-update`.
+@eq-decision-owner · *Definition* · `eq-decision-owner`  
+The joint relation specifies the physically admitted environment, command and outcome triples.
 
-$$
-\rho\longmapsto\rho_j=\frac{P_j\rho P_j}{\operatorname{Tr}(\rho P_j)}.
-$$
+@eq-decision-robust · *Definition* · `eq-decision-robust`  
+A robust command has an admitted outcome and every admitted outcome satisfies the specified goal.
 
-### Chapter 33 — Interference and Entanglement
+@eq-decision-intersection · *Theorem* · `eq-decision-intersection`  
+For finite commands the common-action condition is necessary and sufficient for a deterministic policy achieving the goal in every admitted case.
 
-**@eq-interference-cross** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-interference-cross`.
+@eq-decision-contingent · *Theorem* · `eq-decision-contingent`  
+A first action available throughout admits a successful second-stage policy exactly when every later observation permits a common response.
 
-$$
-|z_1+z_2|^2=a_1^2+a_2^2+2a_1a_2\cos(\phi_1-\phi_2).
-$$
+@eq-decision-aggregate · *Theorem* · `eq-decision-aggregate`  
+Each completed group contributes its two route counts once, weighted by the tally of groups of that composition.
 
-### Chapter 34 — Spin and Quantum Statistics
+### 50 · Experience and Consciousness
 
-**@eq-spin-rotation** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-spin-rotation`.
+@eq-conscious-policy · *Construction* · `eq-conscious-policy`  
+A deterministic response may use the retained record and the present observation. Actual prospective use needs another test.
 
-$$
-U(\mathbf n,\theta)=\cos(\theta/2)I-i\sin(\theta/2)\mathbf n\cdot\boldsymbol\sigma,
-$$
+@eq-conscious-subset · *Definition* · `eq-conscious-subset`  
+The effective observation and specified policy select the compatible triples meeting the command rule.
 
-### Chapter 35 — Electromagnetism
+@eq-conscious-limit · *Theorem* · `eq-conscious-limit`  
+A single observed class without a common successful action rules out a uniform guarantee on that reading.
 
-**@eq-em-native-possibility** — Exact five-region count construction. Identifier: `eq-em-native-possibility`.
+### 51 · Artificial Intelligence and Scientific Comparison
 
-$$
-P(1)=\ln32,\qquad P(2)=\ln16,\qquad \Delta P_{1\to2}=-\ln2.
-$$
+See [Artificial Intelligence and Scientific Comparison](part-08/51-artificial-intelligence.md) for the worked comparison of response profiles and forms of agreement.
 
-**@eq-em-shift** — Specified admitted continuation / exact finite relation. Identifier: `eq-em-shift`.
+### 52 · The R²D Research Program
 
-$$
--\Delta_nR_j=\nabla_-R_j.
-$$
+@eq-program-count · *Theorem* · `eq-program-count`  
+For positive native and complete counts the logarithmic sum is exact by definition.
 
-**@eq-em-positive-response** — Exact invariant for specified continuation. Identifier: `eq-em-positive-response`.
+@eq-program-realization · *Postulate* · `eq-program-realization`  
+Postulate 2 gives the occupancy equality and Postulate 1 supplies the proportional occurrence comparison.
 
-$$
-\mathcal N=\sum_{j=0}^4(\nabla_-R_j)^2=2(\ln2)^2
-$$
+@eq-program-occupancy-test · *Open test* · `eq-program-occupancy-test`  
+The occupancy prediction combines both realization postulates with independently specified compatible counts and productive retention.
 
-### Chapter 36 — Quantum Bound States
-
-**@eq-atomic-admission** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-atomic-admission`.
-
-$$
-\Gamma_n=\{(l,m):0\le l<n,\ -l\le m\le l\}.
-$$
-
-**@eq-atomic-n-square** — Exact multiplicity under declared admission. Identifier: `eq-atomic-n-square`.
-
-$$
-W(n)=\sum_{l=0}^{n-1}(2l+1)=n^2.
-$$
-
-**@eq-atomic-energy** — Conventional Coulomb spectral mapping. Identifier: `eq-atomic-energy`.
-
-$$
-E_n=-\frac{\mu\kappa^2}{2\hbar^2n^2}=-\frac{E_*}{n^2}.
-$$
-
-## Part 7 — Gravitation and Cosmology
-
-### Chapter 37 — The Gravitational Horizon
-
-**@eq-grav-atmosphere-balance** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-grav-atmosphere-balance`.
-
-$$
-\frac{dp}{dz}=-\rho g,\qquad p=n k_BT,\qquad \rho=mn.
-$$
-
-**@eq-grav-atmosphere-ratio** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-grav-atmosphere-ratio`.
-
-$$
-\frac{n(z_2)}{n(z_1)}=\exp\left[-\frac{mg(z_2-z_1)}{k_BT}\right].
-$$
-
-### Chapter 38 — Mass and Relativity
-
-**@eq-grav-reciprocal-boost** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-grav-reciprocal-boost`.
-
-$$
-X'_+=e^{-\xi}X_+,\qquad X'_-=e^{\xi}X_-.
-$$
-
-**@eq-grav-paired-norm** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-grav-paired-norm`.
-
-$$
-X_+X_-=E^2-c^2p_x^2=m^2c^4.
-$$
-
-**@eq-grav-kinetic-energy** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-grav-kinetic-energy`.
-
-$$
-K=E-E_0=(\gamma-1)mc^2=\tfrac12mv^2+O(mv^4/c^2).
-$$
-
-**@eq-grav-radiation-pair** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-grav-radiation-pair`.
-
-$$
-M^2c^4=h^2\left[(f_++f_-)^2-(f_+-f_-)^2\right]=4h^2f_+f_-.
-$$
-
-### Chapter 39 — Gravity and Geometry
-
-**@eq-grav-area-law** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-grav-area-law`.
-
-$$
-g=\frac{G_NM}{r_A^2}=\frac{4\pi G_NM}{\mathcal A}.
-$$
-
-**@eq-grav-tidal-newton** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-grav-tidal-newton`.
-
-$$
-\delta\ddot x^i=-\partial_i\partial_j\varphi\,\delta x^j.
-$$
-
-**@eq-grav-geodesic-deviation** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-grav-geodesic-deviation`.
-
-$$
-\frac{D^2\zeta^\mu}{D\tau^2}=-R^\mu{}_{\alpha\nu\beta}u^\alpha\zeta^\nu u^\beta.
-$$
-
-**@eq-grav-einstein** — Conditional metric/source correspondence; conventional GR calibration. Identifier: `eq-grav-einstein`.
-
-$$
-G_{\mu\nu}+\Lambda g_{\mu\nu}=\frac{8\pi G_N}{c^4}T_{\mu\nu},\qquad
-G_{\mu\nu}=R_{\mu\nu}-\tfrac12 Rg_{\mu\nu}.
-$$
-
-### Chapter 40 — Orbital Mechanics
-
-**@eq-orbit-kepler** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-orbit-kepler`.
-
-$$
-r(\theta)=\frac{p}{1+e\cos\theta},\qquad
-\frac{d\mathcal A_{\mathrm{swept}}}{dt}=\frac12r^2\dot\theta=\frac{\pi ab}{T}.
-$$
-
-**@eq-orbit-acceleration** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-orbit-acceleration`.
-
-$$
-a_r=-\frac{j^2}{p r^2}=-\frac{\mu_G}{r^2},\qquad
-\mu_G=\frac{j^2}{p}=\frac{4\pi^2a^3}{T^2}.
-$$
-
-**@eq-orbit-frequency** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-orbit-frequency`.
-
-$$
-f_{\mathrm{orb}}=\frac{1}{2\pi}\sqrt{\frac{\mu_G}{a^3}}.
-$$
-
-### Chapter 41 — Black Holes
-
-**@eq-bh-entropy** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-bh-entropy`.
-
-$$
-\Sigma_H=\frac{k_B\mathcal A_H}{4\ell_P^2},\qquad
-\ell_P^2=\frac{\hbar G_N}{c^3}.
-$$
-
-**@eq-bh-schwarzschild** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-bh-schwarzschild`.
-
-$$
-\mathcal A_H=16\pi G_N^2M^2/c^4,\qquad
-T_H=\frac{\hbar c^3}{8\pi G_N k_BM}.
-$$
-
-**@eq-bh-first-law** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-bh-first-law`.
-
-$$
-T_H\,d\Sigma_H=c^2\,dM=dE,
-$$
-
-**@eq-bh-frequency-area** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-bh-frequency-area`.
-
-$$
-S_H f_H^2=\frac{c^5}{64\pi^3G_N\hbar}.
-$$
-
-### Chapter 42 — Cosmology
-
-**@eq-cosmo-scale** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-cosmo-scale`.
-
-$$
-d(t)=a(t)\chi,\qquad H(t)=\frac{\dot a(t)}{a(t)}.
-$$
-
-**@eq-cosmo-redshift** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-cosmo-redshift`.
-
-$$
-1+z=\frac{a(t_o)}{a(t_e)}=\frac{f_e}{f_o}.
-$$
-
-**@eq-cosmo-background** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-cosmo-background`.
-
-$$
-H=-\frac{d\ln\widehat f_\Phi}{dt}=\frac{d\ln\widehat L_\Phi}{dt}.
-$$
-
-**@eq-cosmo-friedmann** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-cosmo-friedmann`.
-
-$$
-H^2=\frac{8\pi G_N}{3}\rho-\frac{Kc^2}{a^2}+\frac{\Lambda c^2}{3}.
-$$
-
-### Chapter 43 — The Quantum–Gravitational Relation
-
-**@eq-unify-owner** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-unify-owner`.
-
-$$
-\Omega=\left\{(q,r_1,\ldots,r_6):q+\sum_{i=1}^6r_i=3\right\}.
-$$
-
-**@eq-unify-35** — Exact finite count. Identifier: `eq-unify-35`.
-
-$$
-\Theta_0=\binom63=20,\qquad\Theta_1=\binom62=15,\qquad |\Omega|=35.
-$$
-
-**@eq-unify-common-read** — Exact common read in specified owner. Identifier: `eq-unify-common-read`.
-
-$$
-q_a(\omega)=q_a(\omega')\Longrightarrow F(\omega)=F(\omega')
-\quad\text{for each }a\in\{T,Q,G\}.
-$$
-
-**@eq-unify-retention** — Conditional nested-owner retention correspondence. Identifier: `eq-unify-retention`.
-
-$$
-\frac{c_1}{c_0}\approx\frac{15}{20}e^{-d}=\frac{9}{16}.
-$$
-
-## Part 8 — Computation and Scientific Discovery
-
-### Chapter 44 — The Mathematics of Compatibility
-
-**@eq-compat-native** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-compat-native`.
-
-$$
-W_B(s)=\left|\{\rho(d):d\in D,\ \pi_B(\rho(d))=s\}\right|.
-$$
-
-**@eq-compat-join** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-compat-join`.
-
-$$
-J=\{(x,y,z):(x,y)\in D_{XY},\ (y,z)\in D_{YZ}\}.
-$$
-
-**@eq-compat-rectangular** — Exact join criterion. Identifier: `eq-compat-rectangular`.
-
-$$
-J=D\quad\Longleftrightarrow\quad D_y=X_y\times Z_y\quad\text{for every admitted }y.
-$$
-
-**@eq-compat-profile** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-compat-profile`.
-
-$$
-\mathcal F(d)=(F_t(d))_{t\in T}.
-$$
-
-### Chapter 45 — Computation and Decision
-
-**@eq-decision-owner** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-decision-owner`.
-
-$$
-\Gamma\subseteq E\times A\times O.
-$$
-
-**@eq-decision-robust** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-decision-robust`.
-
-$$
-F(e)=\{a:\Gamma(e,a)\ne\varnothing,\ \Gamma(e,a)\subseteq G\}.
-$$
-
-**@eq-decision-intersection** — Exact decision criterion. Identifier: `eq-decision-intersection`.
-
-$$
-\bigcap_{e\in r^{-1}(z)}F(e)\ne\varnothing
-\quad\text{for every }z\in r(E).
-$$
-
-**@eq-decision-contingent** — Exact contingent-decision criterion. Identifier: `eq-decision-contingent`.
-
-$$
-\forall z\in r_a(E),\quad \bigcap_{e\in r_a^{-1}(z)}F_a(e)\ne\varnothing.
-$$
-
-**@eq-decision-aggregate** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-decision-aggregate`.
-
-$$
-N_\alpha=\sum_k kT_k,\qquad N_\beta=\sum_k(M-k)T_k.
-$$
-
-### Chapter 46 — Consciousness
-
-**@eq-conscious-policy** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-conscious-policy`.
-
-$$
-a=f(m,z).
-$$
-
-**@eq-conscious-subset** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-conscious-subset`.
-
-$$
-\Gamma_f=\{(e,a,o)\in\Gamma:a=f(r(e))\}\subseteq\Gamma.
-$$
-
-**@eq-conscious-limit** — Exact decision-read criterion under declared goal. Identifier: `eq-conscious-limit`.
-
-$$
-\exists z\in r(E):\quad\bigcap_{e\in r^{-1}(z)}F(e)=\varnothing.
-$$
-
-### Chapter 47 — Artificial Intelligence and Science
-
-### Chapter 48 — The R²D Research Program
-
-**@eq-program-count** — Exact definition or finite mathematical relation under declared premises. Identifier: `eq-program-count`.
-
-$$
-\Delta S+\Delta P=\ln\frac{\Theta_k}{\Theta_i}
-$$
-
-**@eq-program-realization** — Canonical realization relation; scoped application. Identifier: `eq-program-realization`.
-
-$$
-\Delta G=\Delta\tau+\Delta P-\Delta R,
-\qquad \Delta\tau\approx\Delta S.
-$$
-
-**@eq-program-occupancy-test** — Physical relation / conditional mapping or derived physical consequence; see chapter. Identifier: `eq-program-occupancy-test`.
-
-$$
-\ln(c_k/c_i)\approx \ln(\Theta_k/\Theta_i)-\Delta R.
-$$
-
-## Unnumbered display equations
-
-### Chapter 3
-
-Display 1 (unnumbered in source).
-
-$$
-W(a)=4,\qquad W(b)=6.
-$$
-
-Display 4 (unnumbered in source).
-
-$$
-\ln W_R(E-E_i)\simeq \ln W_R(E)-\frac{E_i}{k_BT}.
-$$
-
-### Chapter 7
-
-Display 6 (unnumbered in source).
-
-$$
-\frac{c_2}{c_1}\approx\frac94 e^{-C_{{n+1}}}.
-$$
-
-### Chapter 8
-
-Display 4 (unnumbered in source).
-
-$$
-\epsilon_f=\frac{N_i}{N_k+1},\qquad \epsilon_r=\frac{N_k}{N_i+1}.
-$$
-
-### Chapter 9
-
-Display 2 (unnumbered in source).
-
-$$
-D=\{(a,x,u),(b,x,v)\}.
-$$
-
-### Chapter 10
-
-Display 1 (unnumbered in source).
-
-$$
-\Delta A_{n,a,\mathcal C}=\Delta P_{n,a,\mathcal C}-\Delta R_{n,a,\mathcal C}.
-$$
-
-### Chapter 17
-
-Display 1 (unnumbered in source).
-
-$$
-E=h(f_++f_-),\qquad p=\frac{h}{c}(f_+-f_-).
-$$
-
-### Chapter 31
-
-Display 2 (unnumbered in source).
-
-$$
-q=e^{-hf/(k_BT)}.
-$$
-
-### Chapter 32
-
-Display 3 (unnumbered in source).
-
-$$
-\frac1N\sum_{k=0}^{N-1}e^{2\pi i (r-s)k/N}=\delta_{rs}
-$$
-
-### Chapter 33
-
-Display 2 (unnumbered in source).
-
-$$
-|\Psi^-\rangle=\frac{|0\rangle_A|1\rangle_B-|1\rangle_A|0\rangle_B}{\sqrt2}.
-$$
-
-### Chapter 34
-
-Display 2 (unnumbered in source).
-
-$$
-J_+|j,m\rangle=\sqrt{(j-m)(j+m+1)}|j,m+1\rangle.
-$$
-
-Display 3 (unnumbered in source).
-
-$$
-\bar m_{\mathrm{ex}}=\frac{q}{1+q},\qquad
-\bar m_{\mathrm{rep}}=\frac{q}{1-q},\quad 0<q<1\text{ for the latter}.
-$$
-
-### Chapter 35
-
-Display 4 (unnumbered in source).
-
-$$
-E_{y,j}=-\frac{g_Q}{\tau_Q}\Delta_nR_j,\qquad
-B_{z,j}=\frac{g_Q}{L_Q}\nabla_-R_j.
-$$
-
-Display 5 (unnumbered in source).
-
-$$
-\frac{\epsilon_0 E_y^2}{2}=\frac{B_z^2}{2\mu_0}.
-$$
-
-### Chapter 38
-
-Display 2 (unnumbered in source).
-
-$$
-X_+=E+cp_x,\qquad X_-=E-cp_x.
-$$
-
-### Chapter 40
-
-Display 2 (unnumbered in source).
-
-$$
-a_r=\ddot r-r\dot\theta^2=-j^2u^2(u''+u).
-$$
-
-Display 5 (unnumbered in source).
-
-$$
-a_n=\frac{n^2\hbar^2}{\mu\kappa},\qquad
-E_n=-\frac{\mu\kappa^2}{2n^2\hbar^2}.
-$$
-
-### Chapter 41
-
-Display 2 (unnumbered in source).
-
-$$
-S_H=\frac{\mathcal A_H}{4\ell_P^2},\qquad W_H^{\mathrm{eff}}=\exp\left(\frac{\mathcal A_H}{4\ell_P^2}\right).
-$$
-
-## Inventory check
-
-The register contains 165 labeled display equations and 18 additional unnumbered display equations from 48 revised chapters. Equation copies are unnumbered. This is a structural inventory, not independent verification of every mathematical or physical claim.
+@eq-program-matching · *Theorem* · `eq-program-matching`  
+The triangle inequality gives a necessary discrepancy bound under justified absolute errors, state mismatch and model sensitivity.

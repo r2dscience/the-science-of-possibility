@@ -1,94 +1,109 @@
 project:
   type: book
   output-dir: _book
-
 book:
-  title: "The Science of Possibility"
-  subtitle: "A Boundary-First Reconstruction of Science"
-  author: "Josh E. Baker"
+  title: The Science of Possibility
+  subtitle: A Boundary-First Reconstruction of Science
+  author: Josh E. Baker
   chapters:
-    - index.md
-    - preface.md
-    - note-on-method.md
-    - part: "Part I — The Experimental Origin of R²D"
-      chapters:
-        - part-01/01-molecular-mechanisms.md
-        - part-01/02-boltzmann.md
-        - part-01/03-observational-inversion.md
-        - part-01/04-possibility-before-probability.md
-    - part: "Part II — The Mathematical Foundations"
-      chapters:
-        - part-02/05-boundary-defines-count.md
-        - part-02/06-landscape-of-possibility.md
-        - part-02/07-constraint-and-direction.md
-        - part-02/08-thermodynamic-turbine.md
-        - part-02/09-recursive-replacement.md
-        - part-02/10-r2d-law.md
-        - part-02/11-second-law.md
-    - part: "Part III — From Counting to Physics"
-      chapters:
-        - part-03/12-organizing-background.md
-        - part-03/13-space-and-time.md
-        - part-03/14-motion-and-velocity.md
-        - part-03/15-energy-force-and-mass.md
-        - part-03/16-symmetric-recurrence.md
-        - part-03/17-two-horizons.md
-        - part-03/18-physical-projection.md
-    - part: "Part IV — Thermodynamics and the Life Sciences"
-      chapters:
-        - part-04/19-statistical-mechanics.md
-        - part-04/20-chemical-thermodynamics.md
-        - part-04/21-muscle-contraction.md
-        - part-04/22-protein-folding.md
-        - part-04/23-biological-function.md
-        - part-04/24-life-and-evolution.md
-    - part: "Part V — Classical Mechanics"
-      chapters:
-        - part-05/25-mechanical-motion.md
-        - part-05/26-oscillation-and-harmonic-structure.md
-        - part-05/27-hamiltonian-mechanics.md
-        - part-05/28-fluid-mechanics.md
-        - part-05/29-limits-of-continuum-mechanics.md
-    - part: "Part VI — Quantum Mechanics"
-      chapters:
-        - part-06/30-quantum-horizon.md
-        - part-06/31-blackbody-radiation.md
-        - part-06/32-quantum-states-and-measurement.md
-        - part-06/33-interference-and-entanglement.md
-        - part-06/34-spin-and-quantum-statistics.md
-        - part-06/35-electromagnetism.md
-        - part-06/36-quantum-bound-states.md
-    - part: "Part VII — Gravitation and Cosmology"
-      chapters:
-        - part-07/37-gravitational-horizon.md
-        - part-07/38-mass-and-relativity.md
-        - part-07/39-gravity-and-geometry.md
-        - part-07/40-orbital-mechanics.md
-        - part-07/41-black-holes.md
-        - part-07/42-cosmology.md
-        - part-07/43-quantum-gravitational-relation.md
-    - part: "Part VIII — Computation and Scientific Discovery"
-      chapters:
-        - part-08/44-mathematics-of-compatibility.md
-        - part-08/45-computation-and-decision.md
-        - part-08/46-consciousness.md
-        - part-08/47-artificial-intelligence-and-science.md
-        - part-08/48-r2d-research-program.md
+  - index.md
+  - preface.md
+  - note-on-method.md
+  - part: Part I — The Experimental Origin of R²D
+    chapters:
+    - part-01/01-molecular-mechanisms.md
+    - part-01/02-boltzmann.md
+    - part-01/03-observational-inversion.md
+    - part-01/04-possibility-before-probability.md
+  - part: Part II — Recursive Replacement and Realization
+    chapters:
+    - part-02/05-boundary-defines-count.md
+    - part-02/06-one-replacement.md
+    - part-02/07-what-must-a-reading-preserve.md
+    - part-02/08-landscape-of-possibility.md
+    - part-02/09-occurrence-occupancy-retention.md
+    - part-02/10-thermodynamic-turbine.md
+    - part-02/11-r2d-law.md
+    - part-02/12-second-law-and-renewal.md
+  - part: Part III — Geometry, Clocks and Physical Readings
+    chapters:
+    - part-03/13-organizing-background.md
+    - part-03/14-agreement-area-angle.md
+    - part-03/15-correspondence-dimension-depth.md
+    - part-03/16-return-clock.md
+    - part-03/17-space-time-direction.md
+    - part-03/18-motion-and-velocity.md
+    - part-03/19-energy-force-mass.md
+    - part-03/20-two-horizons.md
+  - part: Part IV — Thermodynamics and Life
+    chapters:
+    - part-04/21-statistical-mechanics.md
+    - part-04/22-chemical-thermodynamics.md
+    - part-04/23-the-form-of-muscle.md
+    - part-04/24-protein-folding.md
+    - part-04/25-biological-function.md
+    - part-04/26-life-and-evolution.md
+  - part: Part V — Mechanics and Continuous Descriptions
+    chapters:
+    - part-05/27-motion-before-the-moving-object.md
+    - part-05/28-what-sustains-oscillation.md
+    - part-05/29-hamiltonian-mechanics.md
+    - part-05/30-fluid-mechanics.md
+    - part-05/31-the-limits-of-a-continuum.md
+  - part: Part VI — Quantum Comparisons and Atomic Form
+    chapters:
+    - part-06/32-quantum-horizon.md
+    - part-06/33-blackbody-radiation.md
+    - part-06/34-states-and-measurement.md
+    - part-06/35-interference-and-entanglement.md
+    - part-06/36-electromagnetism.md
+    - part-06/37-angular-form.md
+    - part-06/38-radial-form.md
+    - part-06/39-spin-and-exclusion.md
+  - part: Part VII — Gravitation and Cosmology
+    chapters:
+    - part-07/40-gravitational-horizon.md
+    - part-07/41-mass-and-relativity.md
+    - part-07/42-gravity-and-geometry.md
+    - part-07/43-form-of-an-orbit.md
+    - part-07/44-when-the-moon-returns.md
+    - part-07/45-black-holes-and-the-quarter.md
+    - part-07/46-cosmology-capacity-of-an-area.md
+    - part-07/47-quantum-gravitational-relation.md
+  - part: Part VIII — Knowledge and Scientific Comparison
+    chapters:
+    - part-08/48-what-computation-preserves.md
+    - part-08/49-decision-and-control.md
+    - part-08/50-experience-and-consciousness.md
+    - part-08/51-artificial-intelligence.md
+    - part-08/52-research-program.md
   appendices:
-    - terminology.md
-    - equation-register.md
-
+  - terminology.md
+  - equation-register.md
+  - source-register.md
+  date: '2026-12-28'
+  date-format: D MMMM YYYY
 format:
   html:
     theme: cosmo
     toc: true
     number-sections: true
     html-math-method: mathjax
+    toc-depth: 2
   pdf:
     documentclass: scrreprt
     pdf-engine: lualatex
     toc: true
     number-sections: true
-
+    toc-depth: 1
+    geometry:
+    - left=1in
+    - right=1in
+    - top=1in
+    - bottom=1in
+    colorlinks: true
+    linkcolor: teal
+    urlcolor: teal
+    include-in-header: book-style.tex
 execute:
   enabled: false
